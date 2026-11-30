@@ -4,6 +4,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { ANALYTICS } from "./analytics.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://thegraydome.com";
@@ -141,7 +142,8 @@ function render(p) {
   ];
   const cta = (label) => `<div class="cta"><p><strong>רוצים שנבדוק את המקרה שלכם?</strong></p><p>שלחו בוואטסאפ מה קרה. נחזור עם הערכה כנה ומחיר – לפני שמשלמים משהו.</p><a class="btn-wa" href="${wa(p.waMsg)}" target="_blank" rel="noopener">${label}</a><p style="font-size:15px;color:#5f6368;margin-top:10px">הוואטסאפ שלכם חסום? התקשרו: <a href="tel:+${WA}" style="white-space:nowrap">050-284-3811</a></p></div>`;
   return `<!DOCTYPE html>
-<html lang="he" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="he" dir="rtl"><head><meta charset="UTF-8">
+${ANALYTICS}<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${esc(p.seo)}</title><meta name="description" content="${esc(p.desc)}"><link rel="canonical" href="${url}">
 <meta property="og:title" content="${esc(p.seo)}"><meta property="og:description" content="${esc(p.desc)}"><meta property="og:url" content="${url}"><meta property="og:locale" content="he_IL">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;800&display=swap" rel="stylesheet">

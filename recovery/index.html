@@ -8,6 +8,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-4KCVSVBS2B');
+  gtag('config', 'AW-11225967209');
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
@@ -16,6 +17,7 @@
     if (!type) return;
     gtag('event', type === 'whatsapp' ? 'whatsapp_click' : 'phone_click', { link_url: h, page_path: location.pathname, transport_type: 'beacon' });
     gtag('event', 'generate_lead', { method: type, page_path: location.pathname, transport_type: 'beacon' });
+    gtag('event', 'conversion', { send_to: 'AW-11225967209/1bBACJba17EaEOnU-ugp', transport_type: 'beacon' });
   }, true);
 </script>
 <meta charset="utf-8">

@@ -7,6 +7,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { ANALYTICS } from "./analytics.mjs";
+import EN_ARTICLES from "./articles-en.mjs";
+const EN_SLUGS = new Set(EN_ARTICLES.map((a) => a.slug));
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -141,16 +143,18 @@ article table{width:100%;border-collapse:collapse;margin:1em 0;font-size:16px}ar
 .grid{display:grid;gap:16px}.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px 20px;text-decoration:none;color:var(--text);display:block}.card h2{font-size:20px;margin:0 0 6px}.card p{margin:0;color:var(--muted);font-size:16px}
 .wa-float{position:fixed;bottom:18px;left:18px;background:var(--wa);color:#fff;border-radius:999px;padding:12px 18px;font-weight:700;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.18)}`;
 
-const head = ({ title, desc, url, schema }) => `<!DOCTYPE html>
+const SET_EN = "document.cookie='tgd_lang=en;path=/;max-age=31536000;SameSite=Lax'";
+const alt = (url, en) => en ? `<link rel="alternate" hreflang="he" href="${url}"><link rel="alternate" hreflang="en" href="${en}"><link rel="alternate" hreflang="x-default" href="${url}">` : "";
+const head = ({ title, desc, url, schema, en }) => `<!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="UTF-8">
 ${ANALYTICS}<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}">
+<title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}">${alt(url, en)}
 <meta property="og:type" content="article"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:locale" content="he_IL">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;800&display=swap" rel="stylesheet">
 <style>${CSS}</style>
 ${schema.map((s) => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join("\n")}
 </head><body>
-<header class="top"><div class="in"><a class="logo" href="/">The Gray Dome</a><a href="/blog/">מדריכים</a></div></header>`;
+<header class="top"><div class="in"><a class="logo" href="/">The Gray Dome</a><span><a href="/blog/">מדריכים</a>${en ? ` · <a href="${new URL(en).pathname}" hreflang="en" lang="en" onclick="${SET_EN}">English</a>` : ""}</span></div></header>`;
 
 const waLink = (msg) => `https://wa.me/${WA}?text=${encodeURIComponent(msg || "היי, אני צריך עזרה עם החשבון שלי")}`;
 
@@ -174,7 +178,7 @@ function renderArticle(a, k, date, related) {
   const mid = `<div class="cta"><p><strong>המקרה שלך מסובך יותר?</strong></p><p>שלחו לנו בוואטסאפ מה קרה, ונגיד לכם בכנות אם אפשר לטפל בזה – ומה תוכלו לעשות לבד.</p><a class="btn-wa" href="${waLink(a.wa_message)}" target="_blank" rel="noopener">שליחת המקרה בוואטסאפ</a></div>`;
   const bodyWithCta = body.replace(/<h2/gi, (m) => (++n === 3 ? mid + m : m));
 
-  return `${head({ title: a.seo_title || a.title, desc: a.meta_description, url, schema })}
+  return `${head({ title: a.seo_title || a.title, desc: a.meta_description, url, schema, en: EN_SLUGS.has(a.slug) ? `${SITE}/en/blog/${a.slug}/` : null })}
 <main><nav class="crumbs"><a href="/">דף הבית</a> › <a href="/blog/">מדריכים</a></nav>
 <article><h1>${esc(a.title)}</h1><div class="meta">מאת ${esc(AUTHOR)} · ${heDate(date)}</div>
 ${bodyWithCta}
@@ -190,7 +194,7 @@ function renderIndex(posts) {
   const url = `${SITE}/blog/`;
   const list = [...posts].reverse();
   const schema = [{ "@context": "https://schema.org", "@type": "Blog", name: "מדריכי שחזור ואבטחת חשבונות | The Gray Dome", url, inLanguage: "he-IL" }];
-  return `${head({ title: "מדריכים לשחזור ואבטחת חשבונות פייסבוק, אינסטגרם ווואטסאפ | The Gray Dome", desc: "מדריכים מעשיים: מה עושים כשפרצו לכם לחשבון, כשהוואטסאפ נחסם או כשחשבון המודעות הושבת – צעד אחר צעד.", url, schema })}
+  return `${head({ title: "מדריכים לשחזור ואבטחת חשבונות פייסבוק, אינסטגרם ווואטסאפ | The Gray Dome", desc: "מדריכים מעשיים: מה עושים כשפרצו לכם לחשבון, כשהוואטסאפ נחסם או כשחשבון המודעות הושבת – צעד אחר צעד.", url, schema, en: `${SITE}/en/blog/` })}
 <main><h1>מדריכים לשחזור ואבטחת חשבונות</h1><p class="meta">מה עושים כשפרצו לכם, כשנחסמתם או כשהחשבון הושבת – בשפה פשוטה.</p>
 <div class="grid">${list.map((p) => `<a class="card" href="/blog/${p.slug}/"><h2>${esc(p.title)}</h2><p>${esc(p.excerpt || "")} · ${heDate(p.date)}</p></a>`).join("")}</div>
 </main><a class="wa-float" href="${waLink()}" target="_blank" rel="noopener">💬 וואטסאפ</a></body></html>\n`;
@@ -201,7 +205,9 @@ function renderSitemap(posts) {
     { loc: SITE + "/", pr: "1.0" },
     { loc: SITE + "/facebook-recovery/", pr: "0.9" }, { loc: SITE + "/whatsapp-recovery/", pr: "0.9" },
     { loc: SITE + "/blog/", pr: "0.8", lm: posts.at(-1)?.date },
-    ...posts.map((p) => ({ loc: `${SITE}/blog/${p.slug}/`, lm: p.date, pr: "0.7" }))
+    ...posts.map((p) => ({ loc: `${SITE}/blog/${p.slug}/`, lm: p.date, pr: "0.7" })),
+    { loc: SITE + "/en/", pr: "0.9" }, { loc: SITE + "/en/facebook-recovery/", pr: "0.8" }, { loc: SITE + "/en/whatsapp-recovery/", pr: "0.8" }, { loc: SITE + "/en/blog/", pr: "0.7" },
+    ...EN_ARTICLES.map((a) => ({ loc: `${SITE}/en/blog/${a.slug}/`, lm: posts.find((p) => p.slug === a.slug)?.date, pr: "0.6" }))
   ];
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
     .map((u) => `  <url><loc>${u.loc}</loc>${u.lm ? `<lastmod>${u.lm}</lastmod>` : ""}<priority>${u.pr}</priority></url>`).join("\n")}\n</urlset>\n`;
@@ -222,6 +228,14 @@ function renderLlms(posts) {
 
 ## מדריכים
 ${posts.map((p) => `- [${p.title}](${SITE}/blog/${p.slug}/): ${p.excerpt || ""}`).join("\n")}
+
+## English (US)
+> Independent account recovery guidance for US customers. Not affiliated with Meta. No passwords or codes requested; no guaranteed outcomes. Free case review, price quoted in USD.
+
+- [Home](${SITE}/en/)
+- [Facebook & Instagram recovery help](${SITE}/en/facebook-recovery/)
+- [WhatsApp recovery help](${SITE}/en/whatsapp-recovery/)
+${EN_ARTICLES.map((a) => `- [${a.title}](${SITE}/en/blog/${a.slug}/): ${a.excerpt}`).join("\n")}
 `;
 }
 

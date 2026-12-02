@@ -144,13 +144,13 @@ function render(p) {
   return `<!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="UTF-8">
 ${ANALYTICS}<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>${esc(p.seo)}</title><meta name="description" content="${esc(p.desc)}"><link rel="canonical" href="${url}">
+<title>${esc(p.seo)}</title><meta name="description" content="${esc(p.desc)}"><link rel="canonical" href="${url}"><link rel="alternate" hreflang="he" href="${url}"><link rel="alternate" hreflang="en" href="${SITE}/en/${p.slug}/"><link rel="alternate" hreflang="x-default" href="${url}">
 <meta property="og:title" content="${esc(p.seo)}"><meta property="og:description" content="${esc(p.desc)}"><meta property="og:url" content="${url}"><meta property="og:locale" content="he_IL">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;800&display=swap" rel="stylesheet">
 <style>${CSS}</style>
 ${schema.map((s) => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join("\n")}
 </head><body>
-<header class="top"><div class="in"><a class="logo" href="/">The Gray Dome</a><a href="/blog/">מדריכים</a></div></header>
+<header class="top"><div class="in"><a class="logo" href="/">The Gray Dome</a><span><a href="/blog/">מדריכים</a> · <a href="/en/${p.slug}/" hreflang="en" lang="en" onclick="document.cookie='tgd_lang=en;path=/;max-age=31536000;SameSite=Lax'">English</a></span></div></header>
 <main><h1>${esc(p.title)}</h1>
 ${p.body}
 ${cta("בדיקה ראשונית בוואטסאפ")}

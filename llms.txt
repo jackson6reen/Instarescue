@@ -22,3 +22,21 @@
 - [קיבלתי קוד אימות בלי שביקשתי – מה זה אומר ומה עושים עכשיו](https://thegraydome.com/blog/verification-code-not-requested/): קוד SMS שלא ביקשתם הוא אזהרה מוקדמת. מה זה אומר, מה לא לעשות, ואיך סוגרים את הדלת לפני הפריצה.
 - [קיבלתם הודעה ש"העמוד שלך ייחסם"? כך נראית הונאת Meta Support נגד בעלי עסקים](https://thegraydome.com/blog/meta-support-phishing-page-disabled/): ההונאה שגורמת לרוב הפריצות לעמודים עסקיים: איך היא עובדת, איך מזהים, ומה עושים אם כבר נפלתם.
 - [שחזור חשבון אינסטגרם או פייסבוק שנמחק – מה אפשר להחזיר ועד מתי](https://thegraydome.com/blog/recover-deleted-instagram-facebook-account/): 30 הימים שבהם אפשר לבטל מחיקה, מה קורה אחריהם, ומה עושים כשמישהו אחר מחק לכם את החשבון.
+
+## English (US)
+> Independent account recovery guidance for US customers. Not affiliated with Meta. No passwords or codes requested; no guaranteed outcomes. Free case review, price quoted in USD.
+
+- [Home](https://thegraydome.com/en/)
+- [Facebook & Instagram recovery help](https://thegraydome.com/en/facebook-recovery/)
+- [WhatsApp recovery help](https://thegraydome.com/en/whatsapp-recovery/)
+- [Instagram Hacked? What to Do Right Now – Step-by-Step Recovery Guide](https://thegraydome.com/en/blog/instagram-hacked-what-to-do/): From the email reversal link to instagram.com/hacked and video selfie verification – plus how to lock the account down afterwards.
+- [Facebook Hacked? How to Recover a Hacked Facebook Account, Step by Step](https://thegraydome.com/en/blog/facebook-hacked-recovery/): What to do when your Facebook is hacked – including when the hacker gets to your business Page and your credit card.
+- [WhatsApp Account Recovery: The Complete 2026 Guide](https://thegraydome.com/en/blog/whatsapp-account-recovery-guide/): Every situation in one place: lost phone, new device, restoring from backup, PIN, hacks and bans.
+- [WhatsApp Banned? Temporary Bans, Permanent Bans and Hacks Explained](https://thegraydome.com/en/blog/whatsapp-blocked-what-to-do/): Three different situations, three different fixes – and why you shouldn't pay anyone who promises to 'unban' you.
+- [Instagram or Facebook Account Disabled? How to Appeal the Right Way](https://thegraydome.com/en/blog/disabled-account-appeal/): Suspended, disabled or restricted – how to understand what happened and write an appeal that has a chance.
+- [Business Manager or Ad Account Disabled? A Guide for Advertisers and Business Owners](https://thegraydome.com/en/blog/business-manager-ad-account-blocked/): A media buyer's guide: how to diagnose an ad account or Business Manager restriction and request a proper review.
+- [Facebook, Instagram and WhatsApp Customer Service: Is There a Phone Number?](https://thegraydome.com/en/blog/meta-support-contact-israel/): Why there's no Facebook phone number, what actually works – Help Center, chat, Meta Verified and advertiser support – and how not to fall for scammers.
+- [Someone Is Impersonating You on Instagram or Facebook? How to Report and Remove the Fake Account](https://thegraydome.com/en/blog/impersonation-instagram-facebook/): Reporting an impersonator from the app or by form, what Meta asks for to verify you, and what to do in the meantime.
+- [Got a Verification Code You Didn't Request? What It Means and What to Do Now](https://thegraydome.com/en/blog/verification-code-not-requested/): An SMS code you didn't ask for is an early warning. What it means, what not to do, and how to close the door before a hack.
+- [Got a "Your Page Will Be Disabled" Message? This Is the Meta Support Scam Targeting Businesses](https://thegraydome.com/en/blog/meta-support-phishing-page-disabled/): The scam behind most business Page takeovers: how it works, how to spot it, and what to do if you fell for it.
+- [Recovering a Deleted Instagram or Facebook Account – What You Can Get Back and Until When](https://thegraydome.com/en/blog/recover-deleted-instagram-facebook-account/): The 30 days in which you can cancel a deletion, what happens after, and what to do when someone else deleted your account.

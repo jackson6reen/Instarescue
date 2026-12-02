@@ -49,7 +49,10 @@ const wordCount = (html) => html.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Bo
 
 function pickKeyword(kws, posts) {
   const used = new Set(posts.map((p) => p.kw));
-  const covered = ["פרצו לי לאינסטגרם מה עושים","פרצו לי לפייסבוק מה עושים","נחסם לי הוואטסאפ מה עושים","ביזנס מנג'ר נחסם מה עושים","נחסם לי האינסטגרם מה עושים"];
+  const covered = ["פרצו לי לאינסטגרם מה עושים","פרצו לי לפייסבוק מה עושים","נחסם לי הוואטסאפ מה עושים","ביזנס מנג'ר נחסם מה עושים","נחסם לי האינסטגרם מה עושים",
+    "הודעת פישינג 'העמוד שלך ייחסם' – איך לזהות","קיבלתי קוד אימות מאינסטגרם שלא ביקשתי","שחזור חשבון אינסטגרם שנמחק",
+    "חשבון אינסטגרם הושבת – מה ההבדל בין השבתה זמנית לקבועה","ערעור על השבתת חשבון אינסטגרם – איך לנסח נכון","פרצו לי לוואטסאפ מה לעשות",
+    "Meta Verified – האם זה עוזר לשחזר חשבון","מישהו מבקש כסף כדי לשחרר לי את החשבון – הונאה?"];
   covered.forEach((c) => used.add(c));
   const left = kws.filter((k) => !used.has(k.kw)).sort((a, b) => (a.priority || 9) - (b.priority || 9));
   return left[0] || null;
@@ -118,7 +121,8 @@ function validate(a, minWords = MIN_WORDS) {
   a.body_html = sanitize(a.body_html || "");
   const all = [a.title, a.meta_description, a.body_html, JSON.stringify(a.faq || [])].join(" ");
   for (const r of BANNED) if (r.test(all)) errs.push("ביטוי אסור: " + r);
-  const wc = wordCount(a.body_html);
+  // מילים שמוצגות בדף: גוף המאמר + שאלות נפוצות
+  const wc = wordCount(a.body_html) + (a.faq || []).reduce((n, f) => n + wordCount(`${f.q} ${f.a}`), 0);
   if (wc < minWords) errs.push(`קצר מדי (${wc} מילים)`);
   return errs;
 }

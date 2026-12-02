@@ -249,7 +249,7 @@ function renderMiddleware() {
 const EN_BLOG = new Set(${JSON.stringify(slugs)});
 const SERVICES = new Set(["facebook-recovery", "whatsapp-recovery"]);
 const EN_COUNTRIES = new Set(["US"]);
-const BOTS = /bot|crawl|spider|slurp|bing|google|yandex|baidu|duckduck|facebookexternalhit|meta-externalagent|whatsapp|twitterbot|linkedin|gptbot|chatgpt|oai-searchbot|claude|anthropic|perplexity|applebot|semrush|ahrefs|lighthouse|pagespeed|preview/i;
+const BOTS = /bot|crawl|spider|slurp|bing|google|yandex|baidu|duckduck|facebookexternalhit|meta-externalagent|whatsapp|twitterbot|linkedin|gptbot|chatgpt|oai-searchbot|claudebot|claude-user|claude-searchbot|anthropic-ai|perplexity|applebot|semrush|ahrefs|lighthouse|pagespeed|preview/i;
 
 export const config = { matcher: ["/", "/facebook-recovery/:path*", "/whatsapp-recovery/:path*", "/blog/:path*", "/en/:path*"] };
 

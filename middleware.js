@@ -4,7 +4,7 @@
 const EN_BLOG = new Set(["instagram-hacked-what-to-do","facebook-hacked-recovery","whatsapp-account-recovery-guide","whatsapp-blocked-what-to-do","disabled-account-appeal","business-manager-ad-account-blocked","meta-support-contact-israel","impersonation-instagram-facebook","verification-code-not-requested","meta-support-phishing-page-disabled","recover-deleted-instagram-facebook-account"]);
 const SERVICES = new Set(["facebook-recovery", "whatsapp-recovery"]);
 const EN_COUNTRIES = new Set(["US"]);
-const BOTS = /bot|crawl|spider|slurp|bing|google|yandex|baidu|duckduck|facebookexternalhit|meta-externalagent|whatsapp|twitterbot|linkedin|gptbot|chatgpt|oai-searchbot|claude|anthropic|perplexity|applebot|semrush|ahrefs|lighthouse|pagespeed|preview/i;
+const BOTS = /bot|crawl|spider|slurp|bing|google|yandex|baidu|duckduck|facebookexternalhit|meta-externalagent|whatsapp|twitterbot|linkedin|gptbot|chatgpt|oai-searchbot|claudebot|claude-user|claude-searchbot|anthropic-ai|perplexity|applebot|semrush|ahrefs|lighthouse|pagespeed|preview/i;
 
 export const config = { matcher: ["/", "/facebook-recovery/:path*", "/whatsapp-recovery/:path*", "/blog/:path*", "/en/:path*"] };
 

@@ -35,10 +35,16 @@ jobs:
         run: |
           git config user.name "tgd-content-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add -A blog sitemap.xml robots.txt bot/posts.json
+          git add -A blog sitemap.xml robots.txt llms.txt llms-full.txt bot/posts.json
           git diff --cached --quiet && exit 0
           git commit -m "מאמר יומי: ${{ steps.gen.outputs.title }}"
           git push
+      - name: Notify Bing (IndexNow)
+        if: env.AUTO_PUBLISH == 'true' && steps.gen.outputs.slug != ''
+        continue-on-error: true
+        run: |
+          sleep 120
+          node bot/indexnow.mjs "https://thegraydome.com/blog/${{ steps.gen.outputs.slug }}/" https://thegraydome.com/blog/ https://thegraydome.com/llms.txt
       - name: Open PR for review
         if: env.AUTO_PUBLISH != 'true'
         uses: peter-evans/create-pull-request@v6

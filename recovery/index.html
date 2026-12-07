@@ -228,8 +228,7 @@ if(window.innerWidth<900){var d=document.getElementById('tocd'); if(d) d.removeA
 var WA='972502843811', VERSION='05.10.2026';
 document.getElementById('go').addEventListener('click',function(e){
 e.preventDefault();
-var now=new Date().toLocaleString('he-IL',{timeZone:'Asia/Jerusalem'});
-var msg=['שלום The Gray Dome,','קראתי ואישרתי את הסכם שחזור חשבון ה-WhatsApp ואני מאשר/ת את כל תנאיו.','','כולל: בעלות בחשבון (2.3) | תשלום מראש ותקופת שירות של 30 ימים (3-4) | מדיניות החזרים (6) | הרשאה לפעול בשמי (8) | מדיניות פרטיות','','גרסת הסכם: '+VERSION+' | '+location.origin+location.pathname,'תאריך ושעה: '+now].join('\n');
+var msg='קראתי ואישרתי את ההסכם.';
 window.location.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
 });
 })();

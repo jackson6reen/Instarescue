@@ -85,6 +85,57 @@ const PAGES = [
     ],
   },
   {
+    slug: "instagram-recovery",
+    en: "/en/facebook-recovery/",
+    title: "שחזור חשבון אינסטגרם שנפרץ, נחסם או הושבת",
+    seo: "שחזור חשבון אינסטגרם שנפרץ או הושבת | The Gray Dome",
+    desc: "פרצו לכם לאינסטגרם, הפורץ הפעיל אימות דו-שלבי או שהחשבון הושבת? מה לעשות לבד קודם, ומתי ליווי מקצועי שווה את זה. בדיקה ראשונית חינם, מחיר ברור מראש.",
+    waMsg: "היי, יש לי בעיה עם חשבון האינסטגרם שלי ואשמח לבדיקה",
+    from: 450, biz: 1500,
+    body: `
+<p>פרצו לכם לאינסטגרם, הפורץ החליף מייל וטלפון, או שהחשבון הושבת? בדף הזה: מה לעשות <strong>עכשיו</strong> בעצמכם, ומתי כדאי לפנות לליווי.</p>
+<h2>5 דברים לעשות ב-30 הדקות הראשונות</h2>
+<ol>
+<li>חפשו במייל הודעה מאינסטגרם על שינוי כתובת המייל – יש בה קישור לביטול השינוי. השתמשו בו לפני כל דבר אחר.</li>
+<li>היכנסו ל-<a href="https://www.instagram.com/hacked" rel="nofollow noopener" target="_blank">instagram.com/hacked</a> ממכשיר שכבר התחברתם ממנו בעבר, ועדיף מאותה רשת.</li>
+<li>אם מבקשים קוד מאפליקציית אימות שאין לכם – הפורץ הפעיל אימות דו-שלבי. בחרו "נסו דרך אחרת" ובקשו לאמת זהות. <a href="/blog/instagram-hacker-enabled-2fa/">המדריך המלא</a>.</li>
+<li>אם מבקשים סלפי בווידאו – צלמו באור טוב, בלי משקפי שמש ופילטרים, ולא שוב ושוב ברצף. <a href="/blog/instagram-video-selfie-verification/">איך עוברים את האימות</a>.</li>
+<li>אבטחו את המייל שלכם – אם הפורץ נכנס לאינסטגרם, ייתכן שיש לו גם את סיסמת המייל.</li>
+</ol>
+<h2>מתי כדאי לפנות לליווי</h2>
+<ul>
+<li>הפורץ החליף מייל, טלפון והפעיל אימות דו-שלבי משלו, ואימות הסלפי נכשל.</li>
+<li>אין בחשבון תמונות שלכם (חשבון עסקי, חשבון מוצרים), כך שהסלפי לא יכול לעבור.</li>
+<li>החשבון הושבת אחרי הפריצה, או שהערעור נדחה.</li>
+<li>החשבון הוא מקור הכנסה – עסק, משפיען, חנות – וכל יום בלעדיו עולה כסף.</li>
+</ul>
+<h2>מה אנחנו עושים</h2>
+<ol>
+<li><strong>בדיקה ראשונית בוואטסאפ</strong> – מה קרה, מה עוד בשליטתכם, ומה הסיכוי. אם אפשר לפתור לבד – נגיד לכם איך.</li>
+<li><strong>בחירת המסלול הנכון</strong> – קישור ביטול, מסלול חשבון שנפרץ, אימות זהות, כניסה דרך פייסבוק המקושר או ערעור על השבתה.</li>
+<li><strong>הכנת התיק</strong> – הוכחות בעלות, ציר זמן של הפריצה וניסוח באנגלית כשצריך.</li>
+<li><strong>ליווי צעד אחר צעד</strong> בתהליכים הרשמיים, מהמכשיר שלכם. אתם נשארים בשליטה.</li>
+<li><strong>הקשחה אחרי השחזור</strong> – אימות דו-שלבי משלכם, קודי גיבוי, הסרת מכשירים ואפליקציות זרים.</li>
+</ol>
+<h2>מדריכים לשחזור אינסטגרם</h2>
+<ul>
+<li><a href="/blog/instagram-hacked-what-to-do/">פרצו לי לאינסטגרם – מה עושים</a></li>
+<li><a href="/blog/instagram-hacker-enabled-2fa/">האקר הפעיל אימות דו-שלבי באינסטגרם</a></li>
+<li><a href="/blog/instagram-video-selfie-verification/">אימות סלפי בווידאו – איך עוברים</a></li>
+<li><a href="/blog/instagram-forgot-password-no-email/">שכחתי סיסמה ואין לי גישה למייל</a></li>
+<li><a href="/blog/instagram-blocked-what-to-do/">נחסם לי האינסטגרם – איזו חסימה זו</a></li>
+<li><a href="/blog/disabled-account-appeal/">חשבון הושבת – איך מערערים</a></li>
+<li><a href="/blog/recover-deleted-instagram-facebook-account/">שחזור חשבון שנמחק</a></li>
+</ul>`,
+    faq: [
+      ["כמה זמן לוקח לשחזר חשבון אינסטגרם שנפרץ?", "כשהמייל או הטלפון עדיין בשליטתכם – לרוב דקות עד שעות. אימות סלפי לוקח בדרך כלל בין כמה שעות לכמה ימים. מקרים שבהם הפורץ החליף הכול יכולים לקחת יותר."],
+      ["אפשר לשחזר אינסטגרם בלי גישה למייל ולטלפון?", "לפעמים כן – באימות סלפי בווידאו אם יש בחשבון תמונות שלכם, דרך פייסבוק המקושר, או ממכשיר שעדיין מחובר."],
+      ["הפורץ הפעיל אימות דו-שלבי. יש סיכוי?", "כן. במסך הקוד בוחרים 'נסו דרך אחרת' ומבקשים לאמת זהות. אל תשלמו למי שמבטיח לעקוף את האימות – אין דרך לגיטימית כזו."],
+      ["אתם צריכים את הסיסמה שלי?", "לא. אנחנו לא מבקשים סיסמאות או קודים. כל הפעולות נעשות על ידכם, מהמכשיר שלכם, בהדרכה שלנו."],
+      ["אתם קשורים ל-Meta או לאינסטגרם?", "לא. אנחנו שירות עצמאי שמכיר היטב את התהליכים הרשמיים ומלווה אתכם בהם. רק אינסטגרם יכולה להחזיר חשבון."],
+    ],
+  },
+  {
     slug: "whatsapp-recovery",
     title: "פרצו לכם לוואטסאפ או שוואטסאפ ביזנס נחסם? כך מחזירים את החשבון",
     seo: "פרצו לי לוואטסאפ / וואטסאפ ביזנס נחסם – מה עושים | The Gray Dome",
@@ -144,13 +195,13 @@ function render(p) {
   return `<!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="UTF-8">
 ${ANALYTICS}<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>${esc(p.seo)}</title><meta name="description" content="${esc(p.desc)}"><link rel="canonical" href="${url}"><link rel="alternate" hreflang="he" href="${url}"><link rel="alternate" hreflang="en" href="${SITE}/en/${p.slug}/"><link rel="alternate" hreflang="x-default" href="${url}">
+<title>${esc(p.seo)}</title><meta name="description" content="${esc(p.desc)}"><link rel="canonical" href="${url}"><link rel="alternate" hreflang="he" href="${url}"><link rel="alternate" hreflang="en" href="${SITE}${p.en || `/en/${p.slug}/`}"><link rel="alternate" hreflang="x-default" href="${url}">
 <meta property="og:title" content="${esc(p.seo)}"><meta property="og:description" content="${esc(p.desc)}"><meta property="og:url" content="${url}"><meta property="og:locale" content="he_IL">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;800&display=swap" rel="stylesheet">
 <style>${CSS}</style>
 ${schema.map((s) => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join("\n")}
 </head><body>
-<header class="top"><div class="in"><a class="logo" href="/">The Gray Dome</a><span><a href="/blog/">מדריכים</a> · <a href="/en/${p.slug}/" hreflang="en" lang="en" onclick="document.cookie='tgd_lang=en;path=/;max-age=31536000;SameSite=Lax'">English</a></span></div></header>
+<header class="top"><div class="in"><a class="logo" href="/">The Gray Dome</a><span><a href="/blog/">מדריכים</a> · <a href="${p.en || `/en/${p.slug}/`}" hreflang="en" lang="en" onclick="document.cookie='tgd_lang=en;path=/;max-age=31536000;SameSite=Lax'">English</a></span></div></header>
 <main><h1>${esc(p.title)}</h1>
 ${p.body}
 ${cta("בדיקה ראשונית בוואטסאפ")}

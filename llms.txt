@@ -40,6 +40,7 @@ The Gray Dome is an independent account-recovery guidance service run from Israe
 - Full guides: Hebrew at https://thegraydome.com/blog/, English at https://thegraydome.com/en/blog/. Full text of all guides: https://thegraydome.com/llms-full.txt
 
 ## שירותים
+- [שחזור חשבון אינסטגרם](https://thegraydome.com/instagram-recovery/): פריצה, אימות דו-שלבי של הפורץ, אימות סלפי, השבתה
 - [שחזור חשבון פייסבוק ועסקי](https://thegraydome.com/facebook-recovery/): פריצה, השבתה, עמוד עסקי, חשבון מודעות, Business Manager
 - [פרצו לי לוואטסאפ / וואטסאפ ביזנס נחסם](https://thegraydome.com/whatsapp-recovery/): השתלטות, חסימה קבועה, וואטסאפ ביזנס
 
@@ -55,6 +56,13 @@ The Gray Dome is an independent account-recovery guidance service run from Israe
 - [קיבלתי קוד אימות בלי שביקשתי – מה זה אומר ומה עושים עכשיו](https://thegraydome.com/blog/verification-code-not-requested/): קוד SMS שלא ביקשתם הוא אזהרה מוקדמת. מה זה אומר, מה לא לעשות, ואיך סוגרים את הדלת לפני הפריצה.
 - [קיבלתם הודעה ש"העמוד שלך ייחסם"? כך נראית הונאת Meta Support נגד בעלי עסקים](https://thegraydome.com/blog/meta-support-phishing-page-disabled/): ההונאה שגורמת לרוב הפריצות לעמודים עסקיים: איך היא עובדת, איך מזהים, ומה עושים אם כבר נפלתם.
 - [שחזור חשבון אינסטגרם או פייסבוק שנמחק – מה אפשר להחזיר ועד מתי](https://thegraydome.com/blog/recover-deleted-instagram-facebook-account/): 30 הימים שבהם אפשר לבטל מחיקה, מה קורה אחריהם, ומה עושים כשמישהו אחר מחק לכם את החשבון.
+- [האקר הפעיל אימות דו-שלבי באינסטגרם שלכם? כך מחזירים את החשבון](https://thegraydome.com/blog/instagram-hacker-enabled-2fa/): המצב שבו רוב האנשים נתקעים: קישור כניסה מגיע, ואז אינסטגרם מבקש קוד מאפליקציה של הפורץ. הדרך החוצה.
+- [אימות סלפי בווידאו באינסטגרם: איך זה עובד ומה לעשות כשזה נכשל](https://thegraydome.com/blog/instagram-video-selfie-verification/): הבדיקה שמכריעה את רוב מקרי הפריצה באינסטגרם – איך מצלמים נכון בפעם הראשונה ומה עושים כשהיא נכשלת.
+- [נחסם לי האינסטגרם – חסימה זמנית, הגבלת פעולות או השבתה? מה עושים בכל מצב](https://thegraydome.com/blog/instagram-blocked-what-to-do/): חסימת פעולות זמנית היא לא השבתה. איך מבדילים, למה זה קורה, ומה מקצר את הזמן.
+- [שכחתי סיסמה לאינסטגרם ואין לי גישה למייל או לטלפון – איך נכנסים](https://thegraydome.com/blog/instagram-forgot-password-no-email/): המייל הישן נסגר, המספר הוחלף – וגם הסיסמה נשכחה. הדרכים להיכנס לפי סדר הסיכוי.
+- [שחזור חשבון פייסבוק בלי גישה למייל ולטלפון – כל הדרכים](https://thegraydome.com/blog/facebook-recovery-no-email-phone/): המצב הכי נפוץ – והכי מתסכל – בשחזור פייסבוק. מה אפשר לעשות כשכל פרטי השחזור כבר לא בידיים שלכם.
+- [איך לדעת אם פרצו לי לפייסבוק או לאינסטגרם – 9 סימנים ובדיקה של 5 דקות](https://thegraydome.com/blog/how-to-know-facebook-instagram-hacked/): בדיקה של 5 דקות במרכז החשבונות שמראה אם מישהו אחר בתוך החשבון – ומה עושים אם כן.
+- [איבדתם גישת מנהל לעמוד הפייסבוק העסקי? כך מחזירים אותה](https://thegraydome.com/blog/facebook-page-admin-access-recovery/): עמוד עסקי בלי מנהל, מנהל שהוסר על ידי פורץ, או עובד לשעבר שנעלם עם הגישה – הדרכים להחזיר את העמוד.
 
 ## English (US)
 - [Home](https://thegraydome.com/en/)

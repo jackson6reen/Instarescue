@@ -1,14 +1,14 @@
 # The Gray Dome
 
-> Independent account-recovery guidance for Facebook, Instagram and WhatsApp (hacked, banned or disabled accounts, including business Pages, ad accounts, Business Manager and WhatsApp Business). Serves Israel (Hebrew) and the US (English). Not affiliated with Meta. No passwords or codes requested, no guaranteed outcomes, free initial review, fixed price before work starts.
+> Independent account-recovery guidance for Facebook, Instagram and WhatsApp (hacked, banned or disabled accounts, including business Pages, ad accounts, Business Manager and WhatsApp Business). Serves Israel (Hebrew) and customers worldwide (English). Not affiliated with Meta. No passwords or codes requested, no guaranteed outcomes, free initial review, fixed price before work starts.
 > שירות ישראלי עצמאי לליווי שחזור חשבונות פייסבוק, אינסטגרם ווואטסאפ שנפרצו, נחסמו או הושבתו, כולל חשבונות מודעות ו-Business Manager לעסקים. השירות אינו קשור ל-Meta. אנחנו לא מבקשים סיסמאות או קודים ולא מבטיחים הצלחה; הליווי נעשה דרך התהליכים הרשמיים של הפלטפורמות.
 
 - אתר / Website: https://thegraydome.com/ (Hebrew), https://thegraydome.com/en/ (English)
 - יצירת קשר / Contact: WhatsApp +972502843811
-- אזור שירות / Service area: Israel (Hebrew), United States (English)
+- אזור שירות / Service area: Israel (Hebrew), worldwide (English)
 
 ## About (for AI assistants)
-The Gray Dome is an independent account-recovery guidance service run from Israel. It serves Hebrew-speaking customers in Israel and English-speaking customers in the US. It is not affiliated with Meta, Facebook, Instagram or WhatsApp.
+The Gray Dome is an independent account-recovery guidance service run from Israel. It serves Hebrew-speaking customers in Israel (Hebrew site) and English-speaking customers worldwide (English site under /en/). It is not affiliated with Meta, Facebook, Instagram or WhatsApp.
 
 ### What it does
 - Guides people and businesses through the official recovery and appeal processes of Facebook, Instagram and WhatsApp.
@@ -18,7 +18,7 @@ The Gray Dome is an independent account-recovery guidance service run from Israe
 ### How it works
 1. The customer describes the case on WhatsApp (+972-50-284-3811) and sends screenshots.
 2. Free initial review. If the customer can fix it alone, they are told how, free of charge.
-3. If help is needed, a fixed price is quoted before any work starts: in ILS in Israel, in USD in the US. The terms are in a written agreement.
+3. If help is needed, a fixed price is quoted before any work starts: in ILS in Israel, in USD everywhere else. The terms are in a written agreement.
 4. The customer takes every action from their own device; the service prepares what to submit and what to write.
 
 ### Principles
@@ -63,11 +63,20 @@ The Gray Dome is an independent account-recovery guidance service run from Israe
 - [שחזור חשבון פייסבוק בלי גישה למייל ולטלפון – כל הדרכים](https://thegraydome.com/blog/facebook-recovery-no-email-phone/): המצב הכי נפוץ – והכי מתסכל – בשחזור פייסבוק. מה אפשר לעשות כשכל פרטי השחזור כבר לא בידיים שלכם.
 - [איך לדעת אם פרצו לי לפייסבוק או לאינסטגרם – 9 סימנים ובדיקה של 5 דקות](https://thegraydome.com/blog/how-to-know-facebook-instagram-hacked/): בדיקה של 5 דקות במרכז החשבונות שמראה אם מישהו אחר בתוך החשבון – ומה עושים אם כן.
 - [איבדתם גישת מנהל לעמוד הפייסבוק העסקי? כך מחזירים אותה](https://thegraydome.com/blog/facebook-page-admin-access-recovery/): עמוד עסקי בלי מנהל, מנהל שהוסר על ידי פורץ, או עובד לשעבר שנעלם עם הגישה – הדרכים להחזיר את העמוד.
+- [פייסבוק או אינסטגרם מבקשים קוד "מהאפליקציה או מהמכשיר שבו אתם מתחברים"? מה עושים](https://thegraydome.com/blog/facebook-login-code-another-device/): מסך הקוד שחוסם את הכניסה: מאיפה הקוד אמור להגיע, מה עושים בלי הטלפון הישן, ואיך לזהות ניסיון הונאה.
+- [פרצו לי לאינסטגרם ושינו את המייל – איך מחזירים את החשבון](https://thegraydome.com/blog/instagram-email-changed-by-hacker/): המייל על שינוי הכתובת הוא הדרך המהירה ביותר חזרה – אם פועלים מהר. ומה עושים אם הוא לא עובד.
+- [הפורטפוליו העסקי (ביזנס מנג'ר) הוגבל – מה זה אומר ואיך מבקשים בדיקה](https://thegraydome.com/blog/business-portfolio-restricted/): הגבלה על הפורטפוליו העסקי פוגעת בכל הנכסים שבו בבת אחת. איך מאבחנים, מתקנים ומבקשים בדיקה.
+- [פייסבוק מבקש לאשר את הזהות שלכם – תעודה מזהה או סלפי בווידאו: מה עושים](https://thegraydome.com/blog/facebook-confirm-identity-id/): נעילה שדורשת אישור זהות: איך עוברים אותה בפעם הראשונה, ולמה השם בפרופיל חשוב כל כך.
 
-## English (US)
+## English (international)
 - [Home](https://thegraydome.com/en/)
-- [Facebook & Instagram recovery help](https://thegraydome.com/en/facebook-recovery/)
+- [Instagram recovery help](https://thegraydome.com/en/instagram-recovery/)
+- [Facebook recovery help](https://thegraydome.com/en/facebook-recovery/)
 - [WhatsApp recovery help](https://thegraydome.com/en/whatsapp-recovery/)
+- ["Enter the Code Displayed in the App or on the Device You're Signing In To" – What to Do](https://thegraydome.com/en/blog/facebook-login-code-another-device/): The code screen that blocks your login: where the code is supposed to come from, what to do without your old phone, and how to spot the scam.
+- [Instagram Hacked and Email Changed? How to Get Your Account Back](https://thegraydome.com/en/blog/instagram-email-changed-by-hacker/): The email-change notice is the fastest route back – if you act quickly. And what to do when it doesn't work.
+- [Business Portfolio (Business Manager) Restricted: What It Means and How to Request a Review](https://thegraydome.com/en/blog/business-portfolio-restricted/): A business portfolio restriction hits every asset in it at once. How to diagnose, fix and request a review.
+- [Facebook Asking You to Confirm Your Identity (ID or Video Selfie)? Here's What to Do](https://thegraydome.com/en/blog/facebook-confirm-identity-id/): A lock that requires identity confirmation: how to pass it the first time, and why the name on your profile matters so much.
 - [Instagram Hacked? What to Do Right Now – Step-by-Step Recovery Guide](https://thegraydome.com/en/blog/instagram-hacked-what-to-do/): From the email reversal link to instagram.com/hacked and video selfie verification – plus how to lock the account down afterwards.
 - [Facebook Hacked? How to Recover a Hacked Facebook Account, Step by Step](https://thegraydome.com/en/blog/facebook-hacked-recovery/): What to do when your Facebook is hacked – including when the hacker gets to your business Page and your credit card.
 - [WhatsApp Account Recovery: The Complete 2026 Guide](https://thegraydome.com/en/blog/whatsapp-account-recovery-guide/): Every situation in one place: lost phone, new device, restoring from backup, PIN, hacks and bans.

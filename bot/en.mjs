@@ -47,19 +47,19 @@ function head({ title, desc, url, heUrl, schema, type = "website" }) {
 <html lang="en" dir="ltr"><head><meta charset="UTF-8">
 ${ANALYTICS}<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}">
-<link rel="alternate" hreflang="en" href="${url}"><link rel="alternate" hreflang="he" href="${heUrl}"><link rel="alternate" hreflang="x-default" href="${heUrl}">
+<link rel="alternate" hreflang="en" href="${url}"><link rel="alternate" hreflang="he" href="${heUrl}"><link rel="alternate" hreflang="x-default" href="${url}">
 <meta property="og:type" content="${type}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:locale" content="en_US"><meta property="og:site_name" content="The Gray Dome">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
 <style>${CSS}</style>
 ${schema.map((s) => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join("\n")}
 </head><body>
-<header class="top"><div class="in"><a class="logo" href="/en/">The Gray Dome</a><nav><a href="/en/facebook-recovery/">Facebook &amp; Instagram</a><a href="/en/whatsapp-recovery/">WhatsApp</a><a href="/en/blog/">Guides</a><a href="${new URL(heUrl).pathname}" hreflang="he" lang="he" onclick="${setLang("he")}">עברית</a></nav></div></header>`;
+<header class="top"><div class="in"><a class="logo" href="/en/">The Gray Dome</a><nav><a href="/en/instagram-recovery/">Instagram</a><a href="/en/facebook-recovery/">Facebook</a><a href="/en/whatsapp-recovery/">WhatsApp</a><a href="/en/blog/">Guides</a><a href="${new URL(heUrl).pathname}" hreflang="he" lang="he" onclick="${setLang("he")}">עברית</a></nav></div></header>`;
 }
 
 const foot = (msg) => `<a class="wa-float" href="${wa(msg)}" target="_blank" rel="noopener">💬 WhatsApp us</a></body></html>\n`;
 
 const cta = (msg, title = "Want us to look at your case?", text = "Message us on WhatsApp with what happened. We'll reply with an honest assessment and a price in USD – before you pay anything.", label = "Free case review on WhatsApp") =>
-  `<div class="cta"><p><strong>${title}</strong></p><p>${text}</p><a class="btn-wa" href="${wa(msg)}" target="_blank" rel="noopener">${label}</a><p style="font-size:14px;color:#5f6368;margin-top:10px">Our team is based in Israel (GMT+2). We usually reply within a few hours, including US mornings and evenings.</p></div>`;
+  `<div class="cta"><p><strong>${title}</strong></p><p>${text}</p><a class="btn-wa" href="${wa(msg)}" target="_blank" rel="noopener">${label}</a><p style="font-size:14px;color:#5f6368;margin-top:10px">Our team is based in Israel (GMT+2). We usually reply within a few hours, across US, UK and European time zones.</p></div>`;
 
 const PRICING = `<h2>Pricing</h2>
 <p>Every case is different – a hacked personal profile is not the same job as a disabled Business Manager with three ad accounts. So we don't publish a one-size-fits-all price:</p>
@@ -102,7 +102,44 @@ const SERVICES = [
       ["Do you need my password?", "No. You take every action from your own device; we tell you exactly what to do and what to write."],
       ["How much does it cost?", "It depends on the case. After a free review we give you a fixed price in USD. Nothing is charged before you accept it."],
       ["Can you guarantee my account back?", "No – and you should be wary of anyone who does. Only Meta can restore an account. We maximize your chances by doing it correctly."],
-      ["I'm in the US and you're in Israel. Is that a problem?", "No. Everything happens on WhatsApp and the platforms are the same worldwide. We cover US mornings and evenings."],
+      ["I'm outside Israel. Is that a problem?", "No. Everything happens on WhatsApp and the platforms are the same worldwide. We cover US, UK and European business hours."],
+    ],
+  },
+  {
+    slug: "instagram-recovery",
+    title: "Instagram Account Recovery Help – Hacked, Locked or Disabled",
+    seo: "Instagram Account Recovery Help | Hacked or Disabled | The Gray Dome",
+    desc: "Instagram hacked, email changed, hacker-enabled 2FA, failed video selfie or disabled account? Independent guided recovery through Instagram's official processes. Free case review, price in USD, no passwords.",
+    msg: "Hi, I need help recovering my Instagram account",
+    body: `<p class="lead"><strong>Locked out of Instagram?</strong> Whether the hacker changed your email and phone, turned on their own two-factor authentication, or the account was disabled, we guide you through Instagram's official recovery and appeal processes. Free initial review, a clear price in USD, and we never ask for your password.</p>
+<h2>Do this first (the first 30 minutes)</h2>
+<ol class="steps">
+<li>Search your inbox, including spam, for Instagram's email about the email change. Its "secure your account" link is the fastest way back.</li>
+<li>Go to instagram.com/hacked from a phone or computer you've used before, on the same network if possible.</li>
+<li>Asked for an authenticator code you don't have? Tap "Try another way" and confirm your identity.</li>
+<li>Video selfie: good light, no sunglasses or filters, and don't retry it ten times in a row.</li>
+<li>Secure your email account – if they got into Instagram, they may have your email password too.</li>
+</ol>
+<h2>When guided help is worth it</h2>
+<div class="grid three">
+<div class="card"><h3>Everything was changed</h3><p>Email, phone and 2FA replaced by the hacker, and the selfie check keeps failing.</p></div>
+<div class="card"><h3>No photos of you</h3><p>Business, brand or product accounts where a selfie check can't pass.</p></div>
+<div class="card"><h3>Disabled after the hack</h3><p>Appeals that explain the compromise – before the deadline runs out.</p></div>
+</div>
+<h2>Free guides</h2>
+<ul>
+<li><a href="/en/blog/instagram-hacked-what-to-do/">Instagram hacked – what to do right now</a></li>
+<li><a href="/en/blog/instagram-email-changed-by-hacker/">Instagram email changed by the hacker</a></li>
+<li><a href="/en/blog/facebook-login-code-another-device/">Asked for a code from another device</a></li>
+<li><a href="/en/blog/disabled-account-appeal/">Account disabled – how to appeal</a></li>
+<li><a href="/en/blog/recover-deleted-instagram-facebook-account/">Recovering a deleted account</a></li>
+</ul>`,
+    faq: [
+      ["How long does it take to recover a hacked Instagram account?", "If you still control the email or phone, usually minutes to hours. A video selfie review typically takes hours to a few days. Cases where everything was changed can take longer."],
+      ["Can you recover Instagram without access to the email and phone?", "Sometimes – through a video selfie if the account has photos of you, via a linked Facebook profile, or from a device that's still logged in."],
+      ["The hacker turned on two-factor authentication. Is there still a chance?", "Yes. On the code screen choose 'Try another way' and ask to confirm your identity. Don't pay anyone offering to bypass 2FA – there's no legitimate way to do that."],
+      ["Do you need my password?", "No. We never ask for passwords or codes. You take every action from your own device while we guide you."],
+      ["Are you part of Instagram or Meta?", "No. We're an independent service. Only Instagram can restore an account; we help you through the official process correctly."],
     ],
   },
   {
@@ -133,7 +170,7 @@ const SERVICES = [
 function renderService(p) {
   const url = `${SITE}/en/${p.slug}/`;
   const schema = [
-    { "@context": "https://schema.org", "@type": "Service", name: p.title, serviceType: "Account recovery guidance", areaServed: "US", inLanguage: "en-US", provider: org, url },
+    { "@context": "https://schema.org", "@type": "Service", name: p.title, serviceType: "Account recovery guidance", areaServed: "Worldwide", inLanguage: "en-US", provider: org, url },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: p.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
   ];
   return `${head({ title: p.seo, desc: p.desc, url, heUrl: `${SITE}/${p.slug}/`, schema })}
@@ -198,7 +235,7 @@ function renderHome() {
     ["What if my case can't be fixed?", "We'll tell you before you pay. If there's no realistic path, we say so."],
   ];
   const schema = [
-    { "@context": "https://schema.org", "@type": "ProfessionalService", name: "The Gray Dome", url, description: "Independent account recovery guidance for hacked, banned and disabled Facebook, Instagram and WhatsApp accounts.", areaServed: "US", inLanguage: "en-US",
+    { "@context": "https://schema.org", "@type": "ProfessionalService", name: "The Gray Dome", url, description: "Independent account recovery guidance for hacked, banned and disabled Facebook, Instagram and WhatsApp accounts.", areaServed: "Worldwide", inLanguage: "en-US",
       contactPoint: { "@type": "ContactPoint", contactType: "customer support", telephone: "+" + WA, availableLanguage: ["English", "Hebrew"] } },
     { "@context": "https://schema.org", "@type": "WebSite", name: "The Gray Dome", url, inLanguage: "en-US" },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
@@ -214,7 +251,7 @@ function renderHome() {
 <h2>What we help with</h2>
 <div class="grid three">
 <a class="card" href="/en/facebook-recovery/"><h3>Facebook</h3><p>Hacked, disabled, business Page taken over, ad account or Business Manager restricted.</p></a>
-<a class="card" href="/en/facebook-recovery/"><h3>Instagram</h3><p>Hacked with email, phone and 2FA changed; disabled accounts; impersonation.</p></a>
+<a class="card" href="/en/instagram-recovery/"><h3>Instagram</h3><p>Hacked with email, phone and 2FA changed; disabled accounts; impersonation.</p></a>
 <a class="card" href="/en/whatsapp-recovery/"><h3>WhatsApp</h3><p>Takeovers, unknown PIN, permanent bans, WhatsApp Business numbers.</p></a>
 </div>
 
@@ -244,11 +281,10 @@ ${cta(msg)}
 function renderMiddleware() {
   const slugs = ARTICLES.map((a) => a.slug);
   return `// Generated by bot/en.mjs – do not edit by hand.
-// US visitors see the English site (/en/...), Israeli visitors see Hebrew.
+// Visitors from Israel see Hebrew; visitors from any other country see the English site (/en/...).
 // An explicit choice in the language switcher (cookie tgd_lang) always wins. Search engines and AI crawlers are never redirected.
 const EN_BLOG = new Set(${JSON.stringify(slugs)});
-const SERVICES = new Set(["facebook-recovery", "whatsapp-recovery"]);
-const EN_COUNTRIES = new Set(["US"]);
+const SERVICES = new Set(["facebook-recovery", "instagram-recovery", "whatsapp-recovery"]);
 const BOTS = /bot|crawl|spider|slurp|bing|google|yandex|baidu|duckduck|facebookexternalhit|meta-externalagent|whatsapp|twitterbot|linkedin|gptbot|chatgpt|oai-searchbot|claudebot|claude-user|claude-searchbot|anthropic-ai|perplexity|applebot|semrush|ahrefs|lighthouse|pagespeed|preview/i;
 
 export const config = { matcher: ["/", "/facebook-recovery/:path*", "/whatsapp-recovery/:path*", "/blog/:path*", "/en/:path*"] };
@@ -271,7 +307,7 @@ export default function middleware(request) {
   const url = new URL(request.url);
   const cookie = (request.headers.get("cookie") || "").match(/(?:^|;\\s*)tgd_lang=(en|he)/);
   const country = (request.headers.get("x-vercel-ip-country") || "").toUpperCase();
-  const want = cookie ? cookie[1] : EN_COUNTRIES.has(country) ? "en" : country === "IL" ? "he" : null;
+  const want = cookie ? cookie[1] : country === "IL" ? "he" : country ? "en" : null;
   if (!want) return;
   const isEn = url.pathname === "/en" || url.pathname.startsWith("/en/");
   let target = null;

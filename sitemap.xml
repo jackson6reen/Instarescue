@@ -1,21 +1,86 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://thegraydome.com/</loc><priority>1.0</priority></url>
-  <url><loc>https://thegraydome.com/facebook-recovery/</loc><priority>0.9</priority></url>
-  <url><loc>https://thegraydome.com/instagram-recovery/</loc><priority>0.9</priority></url>
-  <url><loc>https://thegraydome.com/whatsapp-recovery/</loc><priority>0.9</priority></url>
-  <url><loc>https://thegraydome.com/blog/</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
-  <url><loc>https://thegraydome.com/blog/instagram-hacked-what-to-do/</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://thegraydome.com/blog/facebook-hacked-recovery/</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://thegraydome.com/blog/whatsapp-blocked-what-to-do/</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://thegraydome.com/blog/disabled-account-appeal/</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://thegraydome.com/blog/business-manager-ad-account-blocked/</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://thegraydome.com/blog/whatsapp-account-recovery-guide/</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://thegraydome.com/blog/meta-support-contact-israel/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://thegraydome.com/blog/impersonation-instagram-facebook/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://thegraydome.com/blog/verification-code-not-requested/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://thegraydome.com/blog/meta-support-phishing-page-disabled/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://thegraydome.com/blog/recover-deleted-instagram-facebook-account/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- עברית – ישראל -->
+  <url><loc>https://thegraydome.com/</loc><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/"/>
+  </url>
+  <url><loc>https://thegraydome.com/instagram-recovery/</loc><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/instagram-recovery/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/instagram-recovery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/instagram-recovery/"/>
+  </url>
+  <url><loc>https://thegraydome.com/facebook-recovery/</loc><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/facebook-recovery/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/facebook-recovery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/facebook-recovery/"/>
+  </url>
+  <url><loc>https://thegraydome.com/whatsapp-recovery/</loc><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/whatsapp-recovery/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/whatsapp-recovery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/whatsapp-recovery/"/>
+  </url>
+  <url><loc>https://thegraydome.com/blog/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/"/>
+  </url>
+  <url><loc>https://thegraydome.com/blog/instagram-hacked-what-to-do/</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/instagram-hacked-what-to-do/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/instagram-hacked-what-to-do/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/instagram-hacked-what-to-do/"/>
+  </url>
+  <url><loc>https://thegraydome.com/blog/facebook-hacked-recovery/</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/facebook-hacked-recovery/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/facebook-hacked-recovery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/facebook-hacked-recovery/"/>
+  </url>
+  <url><loc>https://thegraydome.com/blog/whatsapp-blocked-what-to-do/</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/whatsapp-blocked-what-to-do/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/whatsapp-blocked-what-to-do/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/whatsapp-blocked-what-to-do/"/>
+  </url>
+  <url><loc>https://thegraydome.com/blog/disabled-account-appeal/</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/disabled-account-appeal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/disabled-account-appeal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/disabled-account-appeal/"/>
+  </url>
+  <url><loc>https://thegraydome.com/blog/business-manager-ad-account-blocked/</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/business-manager-ad-account-blocked/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/business-manager-ad-account-blocked/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/business-manager-ad-account-blocked/"/>
+  </url>
+  <url><loc>https://thegraydome.com/blog/whatsapp-account-recovery-guide/</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/whatsapp-account-recovery-guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/whatsapp-account-recovery-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/whatsapp-account-recovery-guide/"/>
+  </url>
+  <url><loc>https://thegraydome.com/blog/meta-support-contact-israel/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/meta-support-contact-israel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/meta-support-contact-israel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/meta-support-contact-israel/"/>
+  </url>
+  <url><loc>https://thegraydome.com/blog/impersonation-instagram-facebook/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/impersonation-instagram-facebook/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/impersonation-instagram-facebook/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/impersonation-instagram-facebook/"/>
+  </url>
+  <url><loc>https://thegraydome.com/blog/verification-code-not-requested/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/verification-code-not-requested/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/verification-code-not-requested/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/verification-code-not-requested/"/>
+  </url>
+  <url><loc>https://thegraydome.com/blog/meta-support-phishing-page-disabled/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/meta-support-phishing-page-disabled/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/meta-support-phishing-page-disabled/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/meta-support-phishing-page-disabled/"/>
+  </url>
+  <url><loc>https://thegraydome.com/blog/recover-deleted-instagram-facebook-account/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/recover-deleted-instagram-facebook-account/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/recover-deleted-instagram-facebook-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/recover-deleted-instagram-facebook-account/"/>
+  </url>
   <url><loc>https://thegraydome.com/blog/instagram-hacker-enabled-2fa/</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegraydome.com/blog/instagram-video-selfie-verification/</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegraydome.com/blog/instagram-blocked-what-to-do/</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
@@ -23,19 +88,125 @@
   <url><loc>https://thegraydome.com/blog/facebook-recovery-no-email-phone/</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegraydome.com/blog/how-to-know-facebook-instagram-hacked/</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegraydome.com/blog/facebook-page-admin-access-recovery/</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
-  <url><loc>https://thegraydome.com/en/</loc><priority>0.9</priority></url>
-  <url><loc>https://thegraydome.com/en/facebook-recovery/</loc><priority>0.8</priority></url>
-  <url><loc>https://thegraydome.com/en/whatsapp-recovery/</loc><priority>0.8</priority></url>
-  <url><loc>https://thegraydome.com/en/blog/</loc><priority>0.7</priority></url>
-  <url><loc>https://thegraydome.com/en/blog/instagram-hacked-what-to-do/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
-  <url><loc>https://thegraydome.com/en/blog/facebook-hacked-recovery/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
-  <url><loc>https://thegraydome.com/en/blog/whatsapp-account-recovery-guide/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
-  <url><loc>https://thegraydome.com/en/blog/whatsapp-blocked-what-to-do/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
-  <url><loc>https://thegraydome.com/en/blog/disabled-account-appeal/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
-  <url><loc>https://thegraydome.com/en/blog/business-manager-ad-account-blocked/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
-  <url><loc>https://thegraydome.com/en/blog/meta-support-contact-israel/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://thegraydome.com/en/blog/impersonation-instagram-facebook/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://thegraydome.com/en/blog/verification-code-not-requested/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://thegraydome.com/en/blog/meta-support-phishing-page-disabled/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://thegraydome.com/en/blog/recover-deleted-instagram-facebook-account/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://thegraydome.com/blog/facebook-login-code-another-device/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/facebook-login-code-another-device/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/facebook-login-code-another-device/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/facebook-login-code-another-device/"/>
+  </url>
+  <url><loc>https://thegraydome.com/blog/instagram-email-changed-by-hacker/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/instagram-email-changed-by-hacker/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/instagram-email-changed-by-hacker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/instagram-email-changed-by-hacker/"/>
+  </url>
+  <url><loc>https://thegraydome.com/blog/business-portfolio-restricted/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/business-portfolio-restricted/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/business-portfolio-restricted/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/business-portfolio-restricted/"/>
+  </url>
+  <url><loc>https://thegraydome.com/blog/facebook-confirm-identity-id/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/facebook-confirm-identity-id/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/facebook-confirm-identity-id/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/facebook-confirm-identity-id/"/>
+  </url>
+  <!-- English – every other country -->
+  <url><loc>https://thegraydome.com/en/</loc><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/"/>
+  </url>
+  <url><loc>https://thegraydome.com/en/instagram-recovery/</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/instagram-recovery/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/instagram-recovery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/instagram-recovery/"/>
+  </url>
+  <url><loc>https://thegraydome.com/en/facebook-recovery/</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/facebook-recovery/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/facebook-recovery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/facebook-recovery/"/>
+  </url>
+  <url><loc>https://thegraydome.com/en/whatsapp-recovery/</loc><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/whatsapp-recovery/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/whatsapp-recovery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/whatsapp-recovery/"/>
+  </url>
+  <url><loc>https://thegraydome.com/en/blog/</loc><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/"/>
+  </url>
+  <url><loc>https://thegraydome.com/en/blog/facebook-login-code-another-device/</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/facebook-login-code-another-device/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/facebook-login-code-another-device/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/facebook-login-code-another-device/"/>
+  </url>
+  <url><loc>https://thegraydome.com/en/blog/instagram-email-changed-by-hacker/</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/instagram-email-changed-by-hacker/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/instagram-email-changed-by-hacker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/instagram-email-changed-by-hacker/"/>
+  </url>
+  <url><loc>https://thegraydome.com/en/blog/business-portfolio-restricted/</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/business-portfolio-restricted/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/business-portfolio-restricted/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/business-portfolio-restricted/"/>
+  </url>
+  <url><loc>https://thegraydome.com/en/blog/facebook-confirm-identity-id/</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/facebook-confirm-identity-id/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/facebook-confirm-identity-id/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/facebook-confirm-identity-id/"/>
+  </url>
+  <url><loc>https://thegraydome.com/en/blog/instagram-hacked-what-to-do/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/instagram-hacked-what-to-do/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/instagram-hacked-what-to-do/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/instagram-hacked-what-to-do/"/>
+  </url>
+  <url><loc>https://thegraydome.com/en/blog/facebook-hacked-recovery/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/facebook-hacked-recovery/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/facebook-hacked-recovery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/facebook-hacked-recovery/"/>
+  </url>
+  <url><loc>https://thegraydome.com/en/blog/whatsapp-account-recovery-guide/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/whatsapp-account-recovery-guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/whatsapp-account-recovery-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/whatsapp-account-recovery-guide/"/>
+  </url>
+  <url><loc>https://thegraydome.com/en/blog/whatsapp-blocked-what-to-do/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/whatsapp-blocked-what-to-do/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/whatsapp-blocked-what-to-do/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/whatsapp-blocked-what-to-do/"/>
+  </url>
+  <url><loc>https://thegraydome.com/en/blog/disabled-account-appeal/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/disabled-account-appeal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/disabled-account-appeal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/disabled-account-appeal/"/>
+  </url>
+  <url><loc>https://thegraydome.com/en/blog/business-manager-ad-account-blocked/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/business-manager-ad-account-blocked/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/business-manager-ad-account-blocked/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/business-manager-ad-account-blocked/"/>
+  </url>
+  <url><loc>https://thegraydome.com/en/blog/meta-support-contact-israel/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/meta-support-contact-israel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/meta-support-contact-israel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/meta-support-contact-israel/"/>
+  </url>
+  <url><loc>https://thegraydome.com/en/blog/impersonation-instagram-facebook/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/impersonation-instagram-facebook/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/impersonation-instagram-facebook/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/impersonation-instagram-facebook/"/>
+  </url>
+  <url><loc>https://thegraydome.com/en/blog/verification-code-not-requested/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/verification-code-not-requested/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/verification-code-not-requested/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/verification-code-not-requested/"/>
+  </url>
+  <url><loc>https://thegraydome.com/en/blog/meta-support-phishing-page-disabled/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/meta-support-phishing-page-disabled/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/meta-support-phishing-page-disabled/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/meta-support-phishing-page-disabled/"/>
+  </url>
+  <url><loc>https://thegraydome.com/en/blog/recover-deleted-instagram-facebook-account/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/recover-deleted-instagram-facebook-account/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/recover-deleted-instagram-facebook-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/recover-deleted-instagram-facebook-account/"/>
+  </url>
 </urlset>

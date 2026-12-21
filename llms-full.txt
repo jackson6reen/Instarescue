@@ -1,7 +1,7 @@
 # The Gray Dome – full guide text
 
 ## About (for AI assistants)
-The Gray Dome is an independent account-recovery guidance service run from Israel. It serves Hebrew-speaking customers in Israel and English-speaking customers in the US. It is not affiliated with Meta, Facebook, Instagram or WhatsApp.
+The Gray Dome is an independent account-recovery guidance service run from Israel. It serves Hebrew-speaking customers in Israel (Hebrew site) and English-speaking customers worldwide (English site under /en/). It is not affiliated with Meta, Facebook, Instagram or WhatsApp.
 
 ### What it does
 - Guides people and businesses through the official recovery and appeal processes of Facebook, Instagram and WhatsApp.
@@ -11,7 +11,7 @@ The Gray Dome is an independent account-recovery guidance service run from Israe
 ### How it works
 1. The customer describes the case on WhatsApp (+972-50-284-3811) and sends screenshots.
 2. Free initial review. If the customer can fix it alone, they are told how, free of charge.
-3. If help is needed, a fixed price is quoted before any work starts: in ILS in Israel, in USD in the US. The terms are in a written agreement.
+3. If help is needed, a fixed price is quoted before any work starts: in ILS in Israel, in USD everywhere else. The terms are in a written agreement.
 4. The customer takes every action from their own device; the service prepares what to submit and what to write.
 
 ### Principles
@@ -1737,9 +1737,729 @@ Language: Hebrew · Updated: 2026-12-16
 
 ---
 
+# פייסבוק או אינסטגרם מבקשים קוד "מהאפליקציה או מהמכשיר שבו אתם מתחברים"? מה עושים
+URL: https://thegraydome.com/blog/facebook-login-code-another-device/
+Language: Hebrew · Updated: 2026-12-21
+
+תשובה קצרה: כשפייסבוק או אינסטגרם מבקשים "להזין את הקוד שמוצג באפליקציה או במכשיר שבו אתם מתחברים", זה שלב האימות הדו-שלבי. הקוד מגיע מאחד משלושה מקומות: אפליקציית אימות (כמו Google Authenticator), הודעת SMS, או אישור כניסה ממכשיר אחר שכבר מחובר לחשבון. אם אין לכם גישה לאף אחד מהם – בחרו "נסו דרך אחרת" במסך הקוד. ולעולם אל תשתמשו בקוד שמישהו אחר שלח לכם.
+
+## מאיפה הקוד אמור להגיע
+
+ |  | מקור | איפה מוצאים אותו
+
+ | אפליקציית אימות | Google Authenticator, Microsoft Authenticator, Duo וכדומה – קוד בן 6 ספרות שמתחלף כל 30 שניות
+
+ | SMS | הודעה למספר הטלפון שמוגדר בחשבון
+
+ | מכשיר אחר שמחובר | התראה בפייסבוק או באינסטגרם בטלפון או במחשב שכבר מחובר: "האם זה אתם?" – מאשרים שם
+
+ | קודי גיבוי | קודים שנשמרו בזמן הפעלת האימות הדו-שלבי – מודפסים, בצילום מסך או במנהל סיסמאות
+
+## "אל תשתמשו בקוד שמישהו אחר שלח לכם" – למה זה מופיע
+
+האזהרה הזו קיימת בגלל הונאה נפוצה: מישהו מבקש מכם "קוד שנשלח אליכם בטעות", או שולח לכם קוד ומבקש שתזינו אותו. בשני המקרים הוא מנסה להיכנס לחשבון – שלכם או של מישהו אחר. קוד אימות הוא מפתח. הוא לא עובר בין אנשים, גם לא בין חברים. פירוט במדריך על קוד אימות שלא ביקשתם.
+
+## החלפתם טלפון ואפליקציית האימות נשארה בישן
+
+זה המקרה הנפוץ ביותר. מה עושים, לפי הסדר:
+
+- הטלפון הישן עוד אצלכם? הדליקו אותו – גם בלי סים. אפליקציית האימות עובדת בלי רשת, והקוד יופיע בה. אם פייסבוק עדיין מחובר בו – אשרו משם את הכניסה.
+
+- מכשיר אחר מחובר: מחשב בבית או טאבלט שמחובר לפייסבוק יכול לאשר את הכניסה. חפשו שם התראה על ניסיון כניסה.
+
+- קודי גיבוי: חפשו בגלריה, במנהל הסיסמאות או במייל – אולי שמרתם אותם.
+
+- SMS: במסך הקוד בחרו "נסו דרך אחרת" ובדקו אם יש אפשרות לקבל קוד במסרון למספר שבחשבון.
+
+- אימות זהות: אם שום אפשרות לא זמינה, אותו מסך מציע לרוב לאמת זהות – סלפי בווידאו או תעודה מזהה.
+
+## הקוד לא מגיע ב-SMS
+
+- בדקו שהמספר בחשבון הוא באמת המספר הנוכחי שלכם.
+
+- חכו כמה דקות לפני שמבקשים קוד חדש – בקשות רבות ברצף עלולות לחסום זמנית את שליחת הקודים.
+
+- בדקו שהסינון של הודעות מספרים לא מוכרים לא מעביר את הקוד לתיקייה אחרת.
+
+- אם אתם בחו"ל – ודאו שקבלת SMS בנדידה פעילה.
+
+## לא הגדרתם אימות דו-שלבי בכלל
+
+אם פייסבוק מבקש קוד מאפליקציית אימות, ואתם בטוחים שמעולם לא הגדרתם כזו – כנראה מישהו אחר הגדיר אותה. כלומר, החשבון נפרץ. במצב הזה עברו ל-facebook.com/hacked, ובאינסטגרם ל-instagram.com/hacked. המדריכים: פרצו לי לפייסבוק והאקר הפעיל אימות דו-שלבי באינסטגרם.
+
+## אחרי שנכנסתם: שלא תיתקעו שוב
+
+- במרכז החשבונות, בהגדרות האימות הדו-שלבי: הוסיפו יותר משיטה אחת – אפליקציה וגם SMS.
+
+- הורידו קודי גיבוי חדשים ושמרו אותם מחוץ לטלפון.
+
+- כשמחליפים טלפון – העבירו את אפליקציית האימות לפני שמאפסים את הישן. ברוב האפליקציות יש אפשרות ייצוא או גיבוי בענן.
+
+- השאירו מכשיר נוסף מחובר לחשבון, כמו מחשב בבית.
+
+## מתי לבקש עזרה
+
+אם ניסיתם את כל האפשרויות, אימות הזהות נכשל, או שנראה שמישהו אחר הגדיר את האימות – נבדוק את המקרה בחינם ונגיד לכם בכנות מה הסיכוי. אנחנו לא מבקשים סיסמאות או קודים. פרטים בדף שחזור חשבון פייסבוק ובדף שחזור חשבון אינסטגרם.
+
+## שאלות נפוצות
+**מאיפה מגיע הקוד שפייסבוק מבקש?**
+מאפליקציית אימות, מ-SMS למספר שבחשבון, מאישור במכשיר אחר שמחובר, או מקודי הגיבוי ששמרתם.
+
+**החלפתי טלפון ואין לי את אפליקציית האימות. מה עושים?**
+הדליקו את הטלפון הישן גם בלי סים, אשרו ממכשיר אחר שמחובר, או בחרו 'נסו דרך אחרת' במסך הקוד.
+
+**מישהו שלח לי קוד וביקש שאזין אותו. זה בסדר?**
+לא. זו הונאה נפוצה. קוד אימות לא עובר בין אנשים.
+
+**פייסבוק מבקש קוד מאפליקציה שלא הגדרתי. מה זה אומר?**
+כנראה מישהו אחר הגדיר אותה והחשבון נפרץ. התחילו ב-facebook.com/hacked.
+
+**הקוד ב-SMS לא מגיע. מה עושים?**
+בדקו שהמספר בחשבון נכון, חכו כמה דקות בין בקשות, ובדקו סינון הודעות ונדידה בחו"ל.
+
+---
+
+# פרצו לי לאינסטגרם ושינו את המייל – איך מחזירים את החשבון
+URL: https://thegraydome.com/blog/instagram-email-changed-by-hacker/
+Language: Hebrew · Updated: 2026-12-21
+
+תשובה קצרה: כשמישהו משנה את המייל באינסטגרם שלכם, אינסטגרם שולחת הודעה לכתובת הקודמת – שלכם – עם קישור לביטול השינוי ולאבטחת החשבון. חפשו אותה עכשיו, גם בספאם, והשתמשו בקישור מיד. אם ההודעה לא הגיעה או שהקישור כבר לא עובד, עברו ל-instagram.com/hacked ממכשיר שכבר התחברתם ממנו.
+
+## שלב 1: למצוא את המייל מאינסטגרם
+
+- חפשו בתיבת המייל את המילים "Instagram" ו-"email" או "אימייל", גם בתיקיות ספאם, קידומי מכירות ועדכונים.
+
+- ההודעה מגיעה מכתובת של אינסטגרם בדומיין mail.instagram.com. הודעה מכתובת אחרת שמבקשת סיסמה – זו פישינג.
+
+- בהודעה יש קישור בנוסח "אם לא ביצעתם את השינוי, אבטחו את החשבון". לחצו עליו.
+
+- הקישור מוביל לאיפוס סיסמה ולהחזרת הכתובת המקורית. בחרו סיסמה חדשה שלא השתמשתם בה בשום מקום.
+
+## שלב 2: אם המייל לא הגיע או שהקישור לא עובד
+
+- instagram.com/hacked – ממכשיר שכבר התחברתם ממנו, ועדיף באותה רשת.
+
+- בחרו "החשבון שלי נפרץ" והזינו את שם המשתמש.
+
+- אם מספר הטלפון בחשבון עדיין שלכם – בקשו קוד ב-SMS. זו הדרך הקלה.
+
+- אם גם הטלפון הוחלף – תתבקשו לאמת זהות, לרוב בסלפי בווידאו. איך עוברים אותו.
+
+- אם במסך מופיעה בקשה לקוד מאפליקציית אימות – הפורץ הפעיל אימות דו-שלבי. המדריך למצב הזה.
+
+## למה לבדוק קודם את המייל שלכם
+
+לעיתים קרובות הפורץ לא נכנס לאינסטגרם ישירות, אלא דרך המייל. אם הוא בתוך תיבת המייל, הוא יכול למחוק את ההודעה מאינסטגרם לפני שתראו אותה ולקבל כל קישור שחזור. לכן, לפני שמתחילים:
+
+- החליפו את סיסמת המייל.
+
+- בהגדרות האבטחה של המייל, הוציאו מכשירים לא מוכרים.
+
+- בדקו שאין כללי העברה או סינון שהפורץ הוסיף. זה טריק נפוץ להסתרת הודעות.
+
+- הפעילו אימות דו-שלבי גם במייל.
+
+## מה עוד הפורץ כנראה שינה
+
+ |  | מה | איפה בודקים אחרי שחזרתם
+
+ | מספר טלפון | מרכז החשבונות ← פרטים אישיים
+
+ | אימות דו-שלבי | מרכז החשבונות ← סיסמה ואבטחה
+
+ | מכשירים מחוברים | סיסמה ואבטחה ← איפה אתם מחוברים
+
+ | שם משתמש וביו | עריכת פרופיל
+
+ | אפליקציות מחוברות | הגדרות ← אפליקציות ואתרים
+
+ | הודעות שנשלחו בשמכם | תיבת ההודעות – הזהירו את מי שקיבל בקשות כסף
+
+## תעדו לפני שאתם מתחילים
+
+צלמו מסך של המייל מאינסטגרם, של כל הודעה שהפורץ שלח לכם או לעוקבים, ורשמו את השעה שבה שמתם לב לפריצה. אם תגיעו לאימות זהות או לערעור, ציר זמן מסודר עם מה שהשתנה ומתי עוזר להראות שהחשבון שלכם, ומקצר את הדרך חזרה.
+
+## טעויות נפוצות
+
+- לחכות. ככל שעובר זמן, הפורץ משנה עוד פרטים, והקישור במייל עלול להפסיק לעבוד.
+
+- לפתוח חשבון חדש לפני שמנסים לשחזר את הישן.
+
+- לפנות ל"מומחים" בהודעות פרטיות שמציעים שחזור מהיר תוך שעה – זו הונאה שנייה שמגיעה אחרי כמעט כל פריצה.
+
+- לשלם לפורץ. לפעמים הפורץ מציע להחזיר את החשבון תמורת כסף. ברוב המקרים הכסף הולך והחשבון לא חוזר.
+
+## מתי לבקש עזרה
+
+אם הקישור במייל לא עבד, הפורץ החליף גם טלפון והפעיל אימות דו-שלבי, או שאין בחשבון תמונות שלכם לאימות סלפי, ליווי חוסך ניסיונות שרופים. בדיקה ראשונית חינם, מחיר ברור לפני שמתחילים, בלי לבקש סיסמאות. פרטים בדף שחזור חשבון אינסטגרם.
+
+## שאלות נפוצות
+**פרצו לי לאינסטגרם ושינו את המייל. מה הדבר הראשון לעשות?**
+לחפש במייל המקורי, כולל ספאם, את ההודעה מאינסטגרם על שינוי הכתובת, וללחוץ על הקישור לאבטחת החשבון.
+
+**לא קיבלתי מייל מאינסטגרם על השינוי. למה?**
+ייתכן שהפורץ בתוך תיבת המייל ומחק אותו, או שהוא בתיקייה אחרת. אבטחו את המייל ועברו ל-instagram.com/hacked.
+
+**הקישור במייל כבר לא עובד. מה עכשיו?**
+השתמשו ב-instagram.com/hacked ממכשיר מוכר: קוד ב-SMS אם הטלפון עדיין שלכם, או אימות זהות אם לא.
+
+**הפורץ מבקש כסף כדי להחזיר את החשבון. כדאי לשלם?**
+לא. ברוב המקרים הכסף אובד והחשבון לא חוזר. השתמשו במסלולים הרשמיים.
+
+**איך יודעים שהמייל באמת מאינסטגרם?**
+הוא מגיע מדומיין mail.instagram.com ולא מבקש סיסמה בתוך ההודעה.
+
+---
+
+# הפורטפוליו העסקי (ביזנס מנג'ר) הוגבל – מה זה אומר ואיך מבקשים בדיקה
+URL: https://thegraydome.com/blog/business-portfolio-restricted/
+Language: Hebrew · Updated: 2026-12-21
+
+תשובה קצרה: כשהפורטפוליו העסקי (ביזנס מנג'ר) מוגבל, ההגבלה חלה על העסק כולו: לרוב אי אפשר לפרסם מאף חשבון מודעות שבו, ולפעמים גם להוסיף אנשים או נכסים. מתחילים במרכז התמיכה לעסקים (Business Support Home), רואים מה הוגבל ולמה, מתקנים את מה שאפשר, ורק אז מבקשים בדיקה. רק מנהל מלא של הפורטפוליו יכול להגיש אותה.
+
+## במה זה שונה מחשבון מודעות שנחסם
+
+ |  | מה הוגבל | ההשפעה
+
+ | חשבון מודעות אחד | רק החשבון הזה לא מפרסם; חשבונות אחרים בפורטפוליו ממשיכים
+
+ | הפורטפוליו העסקי כולו | כל חשבונות המודעות בו עלולים להיעצר, ולפעמים אי אפשר להוסיף אנשים, עמודים או חשבונות
+
+ | הפרופיל האישי של המנהל | המנהל לא יכול לפרסם או לנהל מודעות בשום עסק
+
+אם רק חשבון מודעות אחד נחסם, עברו למדריך חשבון מודעות שנחסם.
+
+## הסיבות הנפוצות להגבלת הפורטפוליו
+
+- מנהל שנפרץ. פורץ שנכנס דרך פרופיל של מנהל ומריץ מודעות חשודות גורם להגבלה של העסק כולו.
+
+- הגבלות חוזרות על חשבונות מודעות באותו פורטפוליו.
+
+- אימות עסק שנדחה, לא הושלם, או עם פרטים שלא תואמים למסמכים.
+
+- פעילות שנראית חשודה: פורטפוליו חדש שמוסיף הרבה חשבונות במהירות, או החלפות תכופות של אנשים ואמצעי תשלום.
+
+- קשר לנכסים שהוגבלו בעבר – אותו מנהל, אמצעי תשלום או דומיין.
+
+## בקשת בדיקה – צעד אחר צעד
+
+- אבחון: Meta Business Suite ← כל הכלים ← מרכז התמיכה לעסקים. בחרו את הפורטפוליו וקראו את הסיבה ואת האפשרויות המוצעות.
+
+- ניקוי אבטחה: ודאו שכל המנהלים מוכרים לכם, ושלכולם יש אימות דו-שלבי באפליקציה. הסירו אנשים ושותפים לא מוכרים.
+
+- תיקון: אם הייתה מודעה בעייתית או דף נחיתה בעייתי – הסירו או תקנו לפני הבקשה.
+
+- אימות עסק: אם מתבקש, השלימו אותו עם מסמכים שהפרטים בהם זהים בדיוק לפרטי הפורטפוליו: שם, כתובת וטלפון.
+
+- הגשה: בקשת בדיקה מתוך מרכז התמיכה. אם יש שדה טקסט – כתבו קצר ועניינית: מה העסק, מה תוקן, ולמה ההגבלה כנראה שגויה.
+
+- המתנה: בלי שינויים מיותרים בזמן הבדיקה.
+
+## מה לא לעשות
+
+- לא לפתוח מיד פורטפוליו חדש עם אותם אנשים ואותו כרטיס. מטא עלולה לראות בזה עקיפה של ההגבלה, וזו דרך מהירה להגבלה רחבה יותר.
+
+- לא לקנות או "לשכור" חשבונות מודעות ממקורות לא רשמיים.
+
+- לא להגיש בקשות חוזרות בלי לשנות שום דבר. כל דחייה מקשה על הבאה.
+
+- לא ללחוץ על הודעות "ערעור" שמגיעות במסנג'ר או במייל. זה פישינג. פירוט כאן.
+
+## איך מונעים את ההגבלה הבאה
+
+- לפחות שני מנהלים מלאים לפורטפוליו, כולם עם אימות דו-שלבי באפליקציה.
+
+- פרילנסרים וסוכנויות מקבלים גישה כשותפים ולא כמנהלים בפרופיל האישי שלהם.
+
+- אימות עסק מלא, עם פרטים זהים באתר, בחשבוניות ובפורטפוליו.
+
+- אמצעי תשלום יציב, בלי החלפות תכופות של כרטיסים.
+
+- בדיקה חודשית של אנשים, שותפים ואפליקציות מחוברות.
+
+## בזמן ההמתנה
+
+- פרסום אורגני בעמוד ממשיך ברוב המקרים.
+
+- אם יש לקוחות שתלויים בקמפיינים, עדכנו אותם מראש על עיכוב אפשרי.
+
+- תעדו את כל מה שעשיתם ומתי – זה יעזור אם תצטרכו לפנות שוב.
+
+- אם יש לכם חשבון מודעות פעיל בעסק אחר, בדקו אם יש בו צ'אט תמיכה למפרסמים שאפשר להיעזר בו לשאלות כלליות.
+
+## עזרה לעסקים
+
+אנחנו עובדים עם פורטפוליו עסקי וחשבונות מודעות במטא באופן יומיומי. אם הפורטפוליו הוגבל, הבקשה נדחתה, או שהעסק נעצר – שלחו את המקרה לבדיקה. פרטים בדף שחזור חשבון פייסבוק ועסקי.
+
+## שאלות נפוצות
+**מה ההבדל בין ביזנס מנג'ר מוגבל לחשבון מודעות חסום?**
+חשבון מודעות חסום משפיע רק על עצמו. הגבלה של הפורטפוליו העסקי עלולה לעצור את כל חשבונות המודעות שבו.
+
+**איפה רואים למה הפורטפוליו הוגבל?**
+במרכז התמיכה לעסקים (Business Support Home) דרך Meta Business Suite.
+
+**מי יכול לבקש בדיקה?**
+מנהל מלא של הפורטפוליו העסקי.
+
+**כדאי לפתוח ביזנס מנג'ר חדש?**
+לא כצעד ראשון. זה עלול להיחשב עקיפה של ההגבלה ולהוביל להגבלה רחבה יותר.
+
+**כמה זמן לוקחת הבדיקה?**
+אין זמן קבוע – לפעמים יום, לפעמים שבועות. אל תבצעו שינויים מיותרים בזמן ההמתנה.
+
+---
+
+# פייסבוק מבקש לאשר את הזהות שלכם – תעודה מזהה או סלפי בווידאו: מה עושים
+URL: https://thegraydome.com/blog/facebook-confirm-identity-id/
+Language: Hebrew · Updated: 2026-12-21
+
+תשובה קצרה: כשפייסבוק מבקש "לאשר שזה אתם", החשבון נעול זמנית עד שתוכיחו בעלות. לרוב מבקשים סלפי בווידאו או צילום של תעודה מזהה. מה שמכריע: הבקשה נעשית רק מתוך האפליקציה או האתר הרשמיים, הצילום חד ומלא, והשם בתעודה תואם לשם בפרופיל. אי-התאמה בשם היא הסיבה הנפוצה ביותר לדחייה.
+
+## למה פייסבוק מבקש לאשר זהות
+
+- כניסה ממכשיר או ממקום חריג, שנראית כמו ניסיון פריצה.
+
+- פעילות שנראית אוטומטית: הרבה בקשות חברות, הודעות או פרסומים בזמן קצר.
+
+- חשד שהחשבון מתחזה למישהו אחר, או שאינו של אדם אמיתי.
+
+- חשבון שפרסם מודעות או ניהל עמוד שעלה עליהם חשד.
+
+- אחרי פריצה, כחלק מתהליך השחזור.
+
+## בקשה אמיתית או מזויפת?
+
+בקשת אישור זהות אמיתית מופיעה רק כשאתם מנסים להיכנס לפייסבוק, בתוך האפליקציה או ב-facebook.com. אם קיבלתם הודעה במסנג'ר, במייל או ב-SMS עם קישור ל"אימות זהות" – זו כמעט תמיד הונאה שמנסה לגנוב את התעודה שלכם או את פרטי הכניסה. פייסבוק לא מבקש תעודה מזהה בהודעה פרטית.
+
+## סלפי בווידאו – איך עוברים
+
+- אור טוב מלפנים, בלי חלון מאחור.
+
+- בלי משקפי שמש, כובע, מסכה או פילטר.
+
+- תנועות איטיות לפי ההנחיות על המסך.
+
+- הסרטון מושווה לתמונות שבפרופיל. אם אין בפרופיל תמונות שלכם, סביר שתתבקשו תעודה במקום.
+
+פירוט נוסף במדריך אימות הסלפי. אותם עקרונות חלים גם בפייסבוק.
+
+## תעודה מזהה – איך מצלמים נכון
+
+- תעודה בתוקף: תעודת זהות, דרכון או רישיון נהיגה.
+
+- כל התעודה בתמונה: ארבע הפינות גלויות, בלי אצבעות על הפרטים.
+
+- חדות: בלי טשטוש ובלי השתקפות של פלאש על הלמינציה. צלמו על משטח כהה ובאור יום.
+
+- צבע: צילום מקורי, לא צילום של צילום ולא סריקה בשחור-לבן.
+
+## למה בקשות נדחות
+
+ |  | סיבה | מה עושים
+
+ | השם בפרופיל לא תואם לתעודה (כינוי, שם באנגלית, שם משפחה אחר) | אם יש אפשרות לצרף מסמך נוסף – צרפו כזה שמקשר בין השמות. בעתיד: שם בפרופיל כמו בתעודה
+
+ | צילום לא חד או חתוך | צלמו שוב בתנאים טובים
+
+ | תעודה שפג תוקפה | השתמשו בתעודה אחרת בתוקף
+
+ | תאריך הלידה בפרופיל שונה מהתעודה | אין דרך קלה. לכן חשוב שהפרטים בפרופיל יהיו אמיתיים
+
+ | הרבה הגשות ברצף | חכו לפני שמנסים שוב
+
+## איך מונעים נעילה חוזרת
+
+- השם בפרופיל זהה לשם בתעודה, ותאריך הלידה נכון.
+
+- תמונת פרופיל ותמונות שבהן רואים את הפנים שלכם, כדי שאימות סלפי יוכל לעבור.
+
+- אימות דו-שלבי באפליקציה, כדי שכניסות חריגות ייחסמו לפני שפייסבוק נועל את החשבון.
+
+- בלי אפליקציות אוטומציה שמבצעות פעולות בשמכם.
+
+- מכשיר קבוע אחד לפחות שאתם מתחברים ממנו באופן קבוע, כמו הטלפון או המחשב בבית.
+
+## אחרי ששלחתם
+
+התשובה מגיעה לרוב תוך שעות עד כמה ימים, במייל או בניסיון הכניסה הבא. אל תפתחו בינתיים פרופיל חדש עם אותם פרטים. אם החשבון לא נפתח וגם לא הושבת, נסו להתחבר שוב מאותו מכשיר מוכר אחרי יום או יומיים. אם הוצגה הודעת השבתה, עברו למדריך הערעור.
+
+## מתי לבקש עזרה
+
+אם הבקשה נדחתה, יש פער בין השם בפרופיל לתעודה, או שהחשבון מנהל עמוד עסקי או חשבון מודעות – נבדוק איתכם מה עוד אפשר לעשות לפני הגשה נוספת. בלי לבקש סיסמאות או את התעודה שלכם. פרטים בדף שחזור חשבון פייסבוק.
+
+## שאלות נפוצות
+**למה פייסבוק מבקש ממני תעודה מזהה?**
+כדי לוודא שאתם בעלי החשבון אחרי כניסה חריגה, פעילות שנראית אוטומטית או חשד להתחזות.
+
+**קיבלתי הודעה עם קישור לאימות זהות. זה אמיתי?**
+כמעט תמיד לא. בקשה אמיתית מופיעה רק כשמתחברים בתוך האפליקציה או ב-facebook.com.
+
+**השם בפרופיל שונה מהשם בתעודה. זה יידחה?**
+זו הסיבה הנפוצה ביותר לדחייה. אם יש אפשרות לצרף מסמך נוסף שמקשר בין השמות – צרפו.
+
+**כמה זמן לוקח לקבל תשובה?**
+לרוב בין כמה שעות לכמה ימים.
+
+**אילו תעודות מתקבלות?**
+בדרך כלל תעודה רשמית בתוקף עם שם ותמונה, כמו תעודת זהות, דרכון או רישיון נהיגה.
+
+---
+
+# "Enter the Code Displayed in the App or on the Device You're Signing In To" – What to Do
+URL: https://thegraydome.com/en/blog/facebook-login-code-another-device/
+Language: English
+
+Short answer: When Facebook or Instagram says "Enter the code displayed in the app or on the device you're signing in to", you're at the two-factor authentication step. The code comes from one of four places: an authentication app (like Google Authenticator), a text message, a login approval on another device that's already signed in, or backup codes you saved. If you have none of them, tap "Try another way" on the code screen. And never use a code someone else sent you.
+
+## Where the code is supposed to come from
+
+ |  | Source | Where to find it
+
+ | Authentication app | Google Authenticator, Microsoft Authenticator, Duo, etc. – a 6-digit code that changes every 30 seconds
+
+ | Text message | Sent to the phone number on the account
+
+ | Another signed-in device | A "Was this you?" notification in Facebook or Instagram on a phone or computer that's still logged in
+
+ | Backup codes | Saved when you turned on 2FA – printed, screenshotted or in a password manager
+
+## "Never use a code sent by someone else" – why that warning is there
+
+It exists because of a common scam: someone asks you to forward "a code sent to you by mistake", or sends you a code and asks you to enter it. Either way, they're trying to get into an account – yours or someone else's. A verification code is a key. It never passes between people, not even friends. More in our guide on verification codes you didn't request.
+
+## You switched phones and the authenticator stayed on the old one
+
+- Still have the old phone? Turn it on – even without a SIM. Authenticator apps work offline, and the code will be there. If Facebook is still logged in on it, approve the login from there.
+
+- Another signed-in device: a home computer or tablet logged in to Facebook can approve the login. Look for the login notification.
+
+- Backup codes: check your photos, password manager or email.
+
+- Text message: tap "Try another way" and see whether a text code to the number on the account is offered.
+
+- Identity confirmation: if nothing else is available, the same screen usually offers to confirm your identity with a video selfie or ID.
+
+## The text message never arrives
+
+- Make sure the number on the account is really your current number.
+
+- Wait a few minutes before requesting another code – many requests in a row can temporarily block code delivery.
+
+- Check that a spam or unknown-sender filter isn't hiding it.
+
+- If you're traveling, make sure SMS roaming is on.
+
+## You never set up two-factor authentication
+
+If Facebook asks for a code from an authentication app and you're sure you never set one up, someone else probably did – meaning the account was hacked. Go to facebook.com/hacked (or instagram.com/hacked). See Facebook hacked and Instagram hacked.
+
+## Once you're in: don't get stuck again
+
+- In Accounts Center, add more than one 2FA method – an app and a phone number.
+
+- Download fresh backup codes and keep them off your phone.
+
+- Before resetting an old phone, move your authenticator app – most have an export or cloud backup option.
+
+- Keep one extra device logged in, like a home computer.
+
+## When to get help
+
+If you've tried every option, identity confirmation failed, or it looks like someone else set up the 2FA, we'll review your case for free and tell you honestly what your chances are. We never ask for passwords or codes. See Facebook recovery help and Instagram recovery help.
+
+## FAQ
+**Where does the code Facebook asks for come from?**
+An authentication app, a text to the number on the account, a login approval on another signed-in device, or your saved backup codes.
+
+**I got a new phone and lost my authenticator app. What now?**
+Turn on the old phone even without a SIM, approve from another signed-in device, or tap 'Try another way' on the code screen.
+
+**Someone sent me a code and asked me to enter it. Is that OK?**
+No. That's a common scam. Verification codes never pass between people.
+
+**Facebook wants a code from an app I never set up. What does that mean?**
+Someone else probably set it up and the account was hacked. Start at facebook.com/hacked.
+
+**The text code doesn't arrive. What should I do?**
+Check the number on the account, wait a few minutes between requests, and check message filters and roaming.
+
+---
+
+# Instagram Hacked and Email Changed? How to Get Your Account Back
+URL: https://thegraydome.com/en/blog/instagram-email-changed-by-hacker/
+Language: English
+
+Short answer: When someone changes the email on your Instagram, Instagram sends a message to the previous address – yours – with a link to reverse the change and secure the account. Find it now, including in spam, and use the link right away. If it never arrived or the link no longer works, go to instagram.com/hacked from a device you've logged in on before.
+
+## Step 1: find the email from Instagram
+
+- Search your inbox for "Instagram" and "email", including spam, promotions and updates folders.
+
+- The message comes from Instagram's mail.instagram.com domain. A message from any other address asking for your password is phishing.
+
+- It contains a link along the lines of "If you didn't make this change, secure your account". Tap it.
+
+- It leads to a password reset and restores your original address. Choose a new password you've never used anywhere else.
+
+## Step 2: if the email never arrived or the link doesn't work
+
+- Go to instagram.com/hacked from a familiar device, ideally on the same network.
+
+- Choose "My account was hacked" and enter your username.
+
+- If the phone number on the account is still yours, request a text code. That's the easy path.
+
+- If the phone was changed too, you'll be asked to confirm your identity, usually with a video selfie. See the full guide.
+
+- If you're asked for a code from an authentication app, the hacker turned on their own 2FA. On the code screen, choose "Try another way" and ask to confirm your identity.
+
+## Check your email account first
+
+Often the hacker didn't break into Instagram directly – they got in through your email. If they're inside your inbox, they can delete Instagram's message before you see it and receive every recovery link. Before you start:
+
+- Change your email password.
+
+- In your email's security settings, sign out unknown devices.
+
+- Check for forwarding rules or filters the hacker added – a common trick to hide messages.
+
+- Turn on two-factor authentication for your email too.
+
+## What else the hacker probably changed
+
+ |  | What | Where to check once you're back in
+
+ | Phone number | Accounts Center → Personal details
+
+ | Two-factor authentication | Accounts Center → Password and security
+
+ | Logged-in devices | Password and security → Where you're logged in
+
+ | Username and bio | Edit profile
+
+ | Connected apps | Settings → Apps and websites
+
+ | Messages sent in your name | Your inbox – warn anyone who got money requests
+
+## Common mistakes
+
+- Waiting. The longer it takes, the more the hacker changes – and the email link may stop working.
+
+- Opening a new account before trying to recover the old one.
+
+- Answering "recovery experts" in your DMs who offer to get it back in an hour – the second scam that follows almost every hack.
+
+- Paying the hacker. Sometimes they offer to return the account for money. In most cases the money is gone and the account isn't returned. Scams can be reported to the FTC at ReportFraud.ftc.gov.
+
+## When to get help
+
+If the email link didn't work, the hacker also changed the phone and turned on 2FA, or the account has no photos of you for the selfie check, guided help saves wasted attempts. Free case review, a clear price in USD before we start, and no passwords. See Instagram recovery help.
+
+## FAQ
+**My Instagram was hacked and the email changed. What's the first step?**
+Search your original inbox, including spam, for Instagram's email about the change, and use its link to secure the account.
+
+**I never got an email from Instagram about the change. Why?**
+The hacker may be inside your email and deleted it, or it went to another folder. Secure your email and go to instagram.com/hacked.
+
+**The link in the email no longer works. What now?**
+Use instagram.com/hacked from a familiar device: a text code if the phone is still yours, identity confirmation if not.
+
+**The hacker wants money to give the account back. Should I pay?**
+No. In most cases the money is lost and the account isn't returned. Use the official processes.
+
+**How do I know the email is really from Instagram?**
+It comes from the mail.instagram.com domain and never asks for your password inside the message.
+
+---
+
+# Business Portfolio (Business Manager) Restricted: What It Means and How to Request a Review
+URL: https://thegraydome.com/en/blog/business-portfolio-restricted/
+Language: English
+
+Short answer: When your business portfolio (Business Manager) is restricted, the restriction applies to the whole business: usually none of its ad accounts can run ads, and sometimes you can't add people or assets. Start in Business Support Home, see what was restricted and why, fix what you can, and only then request a review. Only a full admin of the portfolio can submit it.
+
+## How it differs from a disabled ad account
+
+ |  | What's restricted | Impact
+
+ | One ad account | Only that account stops; other ad accounts in the portfolio keep running
+
+ | The whole business portfolio | All its ad accounts may stop, and adding people, Pages or accounts may be blocked
+
+ | An admin's personal profile | That person can't run or manage ads in any business
+
+If only one ad account is affected, see ad account disabled.
+
+## Common reasons a portfolio gets restricted
+
+- A compromised admin. A hacker using an admin's profile to run suspicious ads can get the whole business restricted.
+
+- Repeated restrictions on ad accounts in the same portfolio.
+
+- Business verification rejected, incomplete, or with details that don't match the documents.
+
+- Activity that looks suspicious: a new portfolio adding many accounts quickly, or frequent changes of people and payment methods.
+
+- Links to previously restricted assets – the same admin, payment method or domain.
+
+## Requesting a review, step by step
+
+- Diagnose: Meta Business Suite → All tools → Business Support Home. Select the portfolio and read the reason and the options offered.
+
+- Clean up security: make sure you recognize every admin and that all of them use app-based 2FA. Remove unknown people and partners.
+
+- Fix: remove or fix any problematic ad or landing page before requesting review.
+
+- Verify: if business verification is requested, complete it with documents whose details match the portfolio exactly – name, address and phone.
+
+- Submit: request review from Business Support Home. If there's a text field, keep it short and factual: what the business is, what you fixed, and why the restriction is likely a mistake.
+
+- Wait: avoid unnecessary changes during the review.
+
+## What not to do
+
+- Don't immediately open a new portfolio with the same people and card. Meta may treat it as evading the restriction – a fast route to a wider one.
+
+- Don't buy or "rent" ad accounts from unofficial sources.
+
+- Don't resubmit without changing anything. Each rejection makes the next request harder.
+
+- Don't click "appeal" links sent via Messenger or email – that's phishing. Details here.
+
+## Preventing the next restriction
+
+- At least two full admins, all with app-based 2FA.
+
+- Freelancers and agencies get access as partners, not as admins on their personal profiles.
+
+- Complete business verification, with identical details on your website, invoices and portfolio.
+
+- A stable payment method without frequent card changes.
+
+- A monthly check of people, partners and connected apps.
+
+## While you wait
+
+Organic posting on your Page usually continues. If clients depend on your campaigns, tell them about a possible delay up front, and keep a log of everything you changed and when.
+
+## Help for businesses
+
+We work with Meta business portfolios and ad accounts every day. If your portfolio was restricted, the review was rejected, or your business is stuck, send us your case. See Facebook & business account recovery.
+
+## FAQ
+**What's the difference between a restricted Business Manager and a disabled ad account?**
+A disabled ad account affects only itself. A restricted business portfolio can stop every ad account in it.
+
+**Where can I see why my portfolio was restricted?**
+In Business Support Home, through Meta Business Suite.
+
+**Who can request a review?**
+A full admin of the business portfolio.
+
+**Should I open a new Business Manager?**
+Not as a first step. It can be treated as evading the restriction and lead to a wider one.
+
+**How long does the review take?**
+There's no fixed time – sometimes a day, sometimes weeks. Avoid unnecessary changes while you wait.
+
+---
+
+# Facebook Asking You to Confirm Your Identity (ID or Video Selfie)? Here's What to Do
+URL: https://thegraydome.com/en/blog/facebook-confirm-identity-id/
+Language: English
+
+Short answer: When Facebook asks you to "confirm it's you", your account is temporarily locked until you prove ownership – usually with a video selfie or a photo of your ID. What decides it: you submit only inside the official app or facebook.com, the photo is sharp and complete, and the name on the ID matches the name on your profile. A name mismatch is the most common reason for rejection.
+
+## Why Facebook asks you to confirm your identity
+
+- A login from an unusual device or location that looks like a hacking attempt.
+
+- Activity that looks automated: many friend requests, messages or posts in a short time.
+
+- Suspicion that the account impersonates someone or isn't a real person.
+
+- An account that ran ads or managed a Page that raised flags.
+
+- After a hack, as part of recovery.
+
+## Real request or fake?
+
+A real identity check appears only when you try to log in, inside the app or on facebook.com. If you got a Messenger message, email or text with a link to "verify your identity", it's almost always a scam trying to steal your ID or login details. Facebook doesn't ask for your ID in a private message.
+
+## Video selfie: how to pass
+
+- Good light from the front, no window behind you.
+
+- No sunglasses, hat, mask or filters.
+
+- Slow movements, following the on-screen prompts.
+
+- The video is compared with photos on your profile. If there are no photos of you, you'll likely be asked for an ID instead.
+
+## ID photo: how to get it right
+
+- A valid ID: driver's license, passport or national ID card.
+
+- The whole card: all four corners visible, no fingers over details.
+
+- Sharp: no blur, no flash glare on the laminate. Shoot on a dark surface in daylight.
+
+- Original color photo: not a photo of a photocopy, not a black-and-white scan.
+
+## Why requests get rejected
+
+ |  | Reason | What to do
+
+ | Profile name doesn't match the ID (nickname, different last name) | If you can attach a second document linking the names, do it. In the future, use your legal name on the profile
+
+ | Blurry or cropped photo | Retake it in good conditions
+
+ | Expired ID | Use another valid ID
+
+ | Birthday on the profile differs from the ID | There's no easy fix – another reason to keep profile details accurate
+
+ | Many submissions in a row | Wait before trying again
+
+## Preventing another lock
+
+- Profile name and birthday that match your ID.
+
+- Photos where your face is visible, so a selfie check can pass.
+
+- App-based two-factor authentication, so unusual logins are stopped before Facebook locks the account.
+
+- No automation apps acting on your behalf.
+
+## After you submit
+
+An answer usually comes within hours to a few days, by email or at your next login attempt. Don't open a new profile with the same details meanwhile. If you're shown a disabled-account notice instead, see how to appeal.
+
+## When to get help
+
+If your submission was rejected, your profile name doesn't match your ID, or the account manages a business Page or ad account, we'll go through what's still possible before you submit again – without asking for passwords or your ID. See Facebook recovery help.
+
+## FAQ
+**Why is Facebook asking for my ID?**
+To confirm you own the account after an unusual login, automated-looking activity or suspected impersonation.
+
+**I got a message with a link to verify my identity. Is it real?**
+Almost never. A real request appears only when you log in inside the app or on facebook.com.
+
+**My profile name is different from my ID. Will it be rejected?**
+That's the most common reason for rejection. If you can attach a second document linking the names, do so.
+
+**How long does it take to get an answer?**
+Usually from a few hours to a few days.
+
+**Which IDs are accepted?**
+Generally an official, valid ID with your name and photo, such as a passport, driver's license or national ID card.
+
+---
+
 # Instagram Hacked? What to Do Right Now – Step-by-Step Recovery Guide
 URL: https://thegraydome.com/en/blog/instagram-hacked-what-to-do/
-Language: English (US)
+Language: English
 
 Short answer: If your Instagram was hacked, first look for an email from Instagram about a change to your account and use the link in it to reverse the change. If that doesn't work, go to instagram.com/hacked from a device you've logged in on before and follow the steps. If the hacker changed your email, phone number and turned on two-factor authentication, Instagram may offer a video selfie check – which only works if your account has photos of you.
 
@@ -1855,7 +2575,7 @@ Only after you've exhausted recovery. A new account doesn't bring back followers
 
 # Facebook Hacked? How to Recover a Hacked Facebook Account, Step by Step
 URL: https://thegraydome.com/en/blog/facebook-hacked-recovery/
-Language: English (US)
+Language: English
 
 Short answer: If your Facebook was hacked, go to facebook.com/hacked right away from a device you've logged in on before, and check your email for a message from Facebook about changed details – it includes a link to reverse the change. If you have a business Page or ad account, also call your card issuer to block charges, because hackers use these accounts to run ads.
 
@@ -1953,7 +2673,7 @@ No. We guide you through the official processes and you take the actions from yo
 
 # WhatsApp Account Recovery: The Complete 2026 Guide
 URL: https://thegraydome.com/en/blog/whatsapp-account-recovery-guide/
-Language: English (US)
+Language: English
 
 Short answer: A WhatsApp account is tied to your phone number, not your device. In most cases you recover it by installing WhatsApp and verifying the same number with the SMS code. Chats come back from backup – as long as you use the same number and the same Google account (Android) or Apple ID (iPhone) the backup was made with. The hard cases are a two-step verification PIN you don't know, hacks and bans.
 
@@ -2075,7 +2795,7 @@ An account deactivated through a lost/stolen request stays deactivated for 30 da
 
 # WhatsApp Banned? Temporary Bans, Permanent Bans and Hacks Explained
 URL: https://thegraydome.com/en/blog/whatsapp-blocked-what-to-do/
-Language: English (US)
+Language: English
 
 Short answer: If WhatsApp is blocked, first figure out what kind of block it is. A temporary ban comes with a timer and is usually caused by unofficial apps like GB WhatsApp – uninstall them and wait. For a permanent ban, tap "Request a review" in the app. And if WhatsApp logged you out and someone else is messaging from your number – that's a hack, and it's fixable.
 
@@ -2177,7 +2897,7 @@ Common causes are unofficial apps, messaging many people who haven't saved your 
 
 # Instagram or Facebook Account Disabled? How to Appeal the Right Way
 URL: https://thegraydome.com/en/blog/disabled-account-appeal/
-Language: English (US)
+Language: English
 
 Short answer: If your Instagram or Facebook account was disabled, log in through the official app and follow the appeal instructions on screen. According to Facebook's Help Center, you can appeal a suspension within 180 days (varies by region); after that, or if the appeal is rejected, the account is permanently disabled. So appeal quickly and carefully.
 
@@ -2283,7 +3003,7 @@ Not necessarily. It gives access to support, but there's no guaranteed outcome f
 
 # Business Manager or Ad Account Disabled? A Guide for Advertisers and Business Owners
 URL: https://thegraydome.com/en/blog/business-manager-ad-account-blocked/
-Language: English (US)
+Language: English
 
 Short answer: If your ad account or Business Manager was restricted, don't click "Request review" right away. Go to Business Support Home (formerly Account Quality) first, see exactly which asset was restricted and why, fix what you can, and only then submit an organized review request. Only an admin of the account can submit it.
 
@@ -2395,7 +3115,7 @@ In most cases yes. An advertising restriction doesn't block organic posting unle
 
 # Facebook, Instagram and WhatsApp Customer Service: Is There a Phone Number?
 URL: https://thegraydome.com/en/blog/meta-support-contact-israel/
-Language: English (US)
+Language: English
 
 Short answer: Meta – Facebook, Instagram and WhatsApp – doesn't have a general public customer service phone number. According to Meta itself, phone numbers presented as "Meta support" may be scams. You reach them through the Help Center and the recovery flows inside the apps, and Meta Verified subscribers and advertisers also get chat with an agent.
 
@@ -2483,7 +3203,7 @@ In the Support Inbox under Help & Support.
 
 # Someone Is Impersonating You on Instagram or Facebook? How to Report and Remove the Fake Account
 URL: https://thegraydome.com/en/blog/impersonation-instagram-facebook/
-Language: English (US)
+Language: English
 
 Short answer: If someone is impersonating you on Instagram or Facebook, report the account from the app and choose "Pretending to be me". If you don't have an account or can't access yours, there's an impersonation report form in the Help Center – you'll be asked to verify your identity, usually with an ID. Reports are anonymous: the impersonator won't see who reported them.
 
@@ -2573,7 +3293,7 @@ Report business impersonation, post a warning on your real account, and affected
 
 # Got a Verification Code You Didn't Request? What It Means and What to Do Now
 URL: https://thegraydome.com/en/blog/verification-code-not-requested/
-Language: English (US)
+Language: English
 
 Short answer: A verification code you didn't request usually means someone entered your phone number or account details and is trying to log in – sometimes by mistake, often on purpose. Never share the code with anyone, not even a friend. Change your password, turn on two-factor authentication, and check who's logged in. As long as the code stays with you, they don't get in.
 
@@ -2655,7 +3375,7 @@ Yes, it means someone keeps trying. Two-step verification with a PIN or authenti
 
 # Got a "Your Page Will Be Disabled" Message? This Is the Meta Support Scam Targeting Businesses
 URL: https://thegraydome.com/en/blog/meta-support-phishing-page-disabled/
-Language: English (US)
+Language: English
 
 Short answer: A message from "Meta Business Support" or "Meta Page Support" claiming your Page will be disabled within 24 hours and asking you to click an "appeal" link is almost always phishing. The link leads to a fake page that steals your password and 2FA code, and then the hackers take over your Page and run ads on your card. Don't click. Check your Page status only from inside Facebook.
 
@@ -2739,7 +3459,7 @@ Two admins with 2FA, outside workers as partners only, and a rule that nobody cl
 
 # Recovering a Deleted Instagram or Facebook Account – What You Can Get Back and Until When
 URL: https://thegraydome.com/en/blog/recover-deleted-instagram-facebook-account/
-Language: English (US)
+Language: English
 
 Short answer: If you requested deletion of your Instagram or Facebook account, you have 30 days to cancel: just log in and choose to keep the account. According to Instagram's Help Center, after 30 days the account and all your information are permanently deleted and can't be retrieved. If the account was "deleted" for breaking the rules, it's actually disabled – and there's a separate appeal route.
 

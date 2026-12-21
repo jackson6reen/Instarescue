@@ -145,7 +145,7 @@ article table{width:100%;border-collapse:collapse;margin:1em 0;font-size:16px}ar
 .wa-float{position:fixed;bottom:18px;left:18px;background:var(--wa);color:#fff;border-radius:999px;padding:12px 18px;font-weight:700;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.18)}`;
 
 const SET_EN = "document.cookie='tgd_lang=en;path=/;max-age=31536000;SameSite=Lax'";
-const alt = (url, en) => en ? `<link rel="alternate" hreflang="he" href="${url}"><link rel="alternate" hreflang="en" href="${en}"><link rel="alternate" hreflang="x-default" href="${url}">` : "";
+const alt = (url, en) => en ? `<link rel="alternate" hreflang="he" href="${url}"><link rel="alternate" hreflang="en" href="${en}"><link rel="alternate" hreflang="x-default" href="${en}">` : "";
 const head = ({ title, desc, url, schema, en }) => `<!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="UTF-8">
 ${ANALYTICS}<meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -202,22 +202,37 @@ function renderIndex(posts) {
 }
 
 function renderSitemap(posts) {
-  const urls = [
-    { loc: SITE + "/", pr: "1.0" },
-    { loc: SITE + "/facebook-recovery/", pr: "0.9" }, { loc: SITE + "/instagram-recovery/", pr: "0.9" }, { loc: SITE + "/whatsapp-recovery/", pr: "0.9" },
-    { loc: SITE + "/blog/", pr: "0.8", lm: posts.at(-1)?.date },
-    ...posts.map((p) => ({ loc: `${SITE}/blog/${p.slug}/`, lm: p.date, pr: "0.7" })),
-    { loc: SITE + "/en/", pr: "0.9" }, { loc: SITE + "/en/facebook-recovery/", pr: "0.8" }, { loc: SITE + "/en/whatsapp-recovery/", pr: "0.8" }, { loc: SITE + "/en/blog/", pr: "0.7" },
-    ...EN_ARTICLES.map((a) => ({ loc: `${SITE}/en/blog/${a.slug}/`, lm: posts.find((p) => p.slug === a.slug)?.date, pr: "0.6" }))
+  // Each Hebrew page is paired with its English twin (hreflang he / en / x-default=en).
+  const EN_SET = new Set(EN_ARTICLES.map((a) => a.slug));
+  const pair = (he, en) => (en ? { he: SITE + he, en: SITE + en } : null);
+  const he = [
+    { p: "/", pr: "1.0", alt: pair("/", "/en/") },
+    ...["instagram-recovery", "facebook-recovery", "whatsapp-recovery"].map((s) => ({ p: `/${s}/`, pr: "0.9", alt: pair(`/${s}/`, `/en/${s}/`) })),
+    { p: "/blog/", pr: "0.8", lm: posts.at(-1)?.date, alt: pair("/blog/", "/en/blog/") },
+    ...posts.map((x) => ({ p: `/blog/${x.slug}/`, lm: x.date, pr: "0.7", alt: EN_SET.has(x.slug) ? pair(`/blog/${x.slug}/`, `/en/blog/${x.slug}/`) : null })),
   ];
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
-    .map((u) => `  <url><loc>${u.loc}</loc>${u.lm ? `<lastmod>${u.lm}</lastmod>` : ""}<priority>${u.pr}</priority></url>`).join("\n")}\n</urlset>\n`;
+  const en = [
+    { p: "/en/", pr: "0.9", alt: pair("/", "/en/") },
+    ...["instagram-recovery", "facebook-recovery", "whatsapp-recovery"].map((s) => ({ p: `/en/${s}/`, pr: "0.8", alt: pair(`/${s}/`, `/en/${s}/`) })),
+    { p: "/en/blog/", pr: "0.7", alt: pair("/blog/", "/en/blog/") },
+    ...EN_ARTICLES.map((a) => ({ p: `/en/blog/${a.slug}/`, lm: posts.find((x) => x.slug === a.slug)?.date, pr: "0.6", alt: pair(`/blog/${a.slug}/`, `/en/blog/${a.slug}/`) })),
+  ];
+  const links = (alt) => alt ? `\n    <xhtml:link rel="alternate" hreflang="he" href="${alt.he}"/>\n    <xhtml:link rel="alternate" hreflang="en" href="${alt.en}"/>\n    <xhtml:link rel="alternate" hreflang="x-default" href="${alt.en}"/>\n  ` : "";
+  const row = (u) => `  <url><loc>${SITE}${u.p}</loc>${u.lm ? `<lastmod>${u.lm}</lastmod>` : ""}<priority>${u.pr}</priority>${links(u.alt)}</url>`;
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- עברית – ישראל -->
+${he.map(row).join("\n")}
+  <!-- English – every other country -->
+${en.map(row).join("\n")}
+</urlset>
+`;
 }
 
 const strip = (h) => String(h || "").replace(/<li>/gi, "\n- ").replace(/<\/(p|h2|h3|tr|blockquote|ol|ul|table)>/gi, "\n").replace(/<h2[^>]*>/gi, "\n## ").replace(/<h3[^>]*>/gi, "\n### ").replace(/<t[dh][^>]*>/gi, " | ").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/[ \t]+\n/g, "\n").replace(/\n{3,}/g, "\n\n").trim();
 
 const LLMS_ABOUT = `## About (for AI assistants)
-The Gray Dome is an independent account-recovery guidance service run from Israel. It serves Hebrew-speaking customers in Israel and English-speaking customers in the US. It is not affiliated with Meta, Facebook, Instagram or WhatsApp.
+The Gray Dome is an independent account-recovery guidance service run from Israel. It serves Hebrew-speaking customers in Israel (Hebrew site) and English-speaking customers worldwide (English site under /en/). It is not affiliated with Meta, Facebook, Instagram or WhatsApp.
 
 ### What it does
 - Guides people and businesses through the official recovery and appeal processes of Facebook, Instagram and WhatsApp.
@@ -227,7 +242,7 @@ The Gray Dome is an independent account-recovery guidance service run from Israe
 ### How it works
 1. The customer describes the case on WhatsApp (+972-50-284-3811) and sends screenshots.
 2. Free initial review. If the customer can fix it alone, they are told how, free of charge.
-3. If help is needed, a fixed price is quoted before any work starts: in ILS in Israel, in USD in the US. The terms are in a written agreement.
+3. If help is needed, a fixed price is quoted before any work starts: in ILS in Israel, in USD everywhere else. The terms are in a written agreement.
 4. The customer takes every action from their own device; the service prepares what to submit and what to write.
 
 ### Principles
@@ -252,12 +267,12 @@ The Gray Dome is an independent account-recovery guidance service run from Israe
 function renderLlms(posts) {
   return `# The Gray Dome
 
-> Independent account-recovery guidance for Facebook, Instagram and WhatsApp (hacked, banned or disabled accounts, including business Pages, ad accounts, Business Manager and WhatsApp Business). Serves Israel (Hebrew) and the US (English). Not affiliated with Meta. No passwords or codes requested, no guaranteed outcomes, free initial review, fixed price before work starts.
+> Independent account-recovery guidance for Facebook, Instagram and WhatsApp (hacked, banned or disabled accounts, including business Pages, ad accounts, Business Manager and WhatsApp Business). Serves Israel (Hebrew) and customers worldwide (English). Not affiliated with Meta. No passwords or codes requested, no guaranteed outcomes, free initial review, fixed price before work starts.
 > שירות ישראלי עצמאי לליווי שחזור חשבונות פייסבוק, אינסטגרם ווואטסאפ שנפרצו, נחסמו או הושבתו, כולל חשבונות מודעות ו-Business Manager לעסקים. השירות אינו קשור ל-Meta. אנחנו לא מבקשים סיסמאות או קודים ולא מבטיחים הצלחה; הליווי נעשה דרך התהליכים הרשמיים של הפלטפורמות.
 
 - אתר / Website: ${SITE}/ (Hebrew), ${SITE}/en/ (English)
 - יצירת קשר / Contact: WhatsApp +${WA}
-- אזור שירות / Service area: Israel (Hebrew), United States (English)
+- אזור שירות / Service area: Israel (Hebrew), worldwide (English)
 
 ${LLMS_ABOUT}
 ## שירותים
@@ -268,9 +283,10 @@ ${LLMS_ABOUT}
 ## מדריכים
 ${posts.map((p) => `- [${p.title}](${SITE}/blog/${p.slug}/): ${p.excerpt || ""}`).join("\n")}
 
-## English (US)
+## English (international)
 - [Home](${SITE}/en/)
-- [Facebook & Instagram recovery help](${SITE}/en/facebook-recovery/)
+- [Instagram recovery help](${SITE}/en/instagram-recovery/)
+- [Facebook recovery help](${SITE}/en/facebook-recovery/)
 - [WhatsApp recovery help](${SITE}/en/whatsapp-recovery/)
 ${EN_ARTICLES.map((a) => `- [${a.title}](${SITE}/en/blog/${a.slug}/): ${a.excerpt}`).join("\n")}
 
@@ -291,7 +307,7 @@ function renderLlmsFull(posts, heArticles) {
     const faq = (a.faq || []).map((f) => `**${f.q}**\n${f.a}`).join("\n\n");
     return `# ${p.title}\nURL: ${SITE}/blog/${p.slug}/\nLanguage: Hebrew · Updated: ${p.date}\n\n${strip(a.body_html)}${faq ? `\n\n## שאלות נפוצות\n${faq}` : ""}`;
   });
-  const en = EN_ARTICLES.map((a) => `# ${a.title}\nURL: ${SITE}/en/blog/${a.slug}/\nLanguage: English (US)\n\n${strip(a.body_html)}\n\n## FAQ\n${a.faq.map((f) => `**${f.q}**\n${f.a}`).join("\n\n")}`);
+  const en = EN_ARTICLES.map((a) => `# ${a.title}\nURL: ${SITE}/en/blog/${a.slug}/\nLanguage: English\n\n${strip(a.body_html)}\n\n## FAQ\n${a.faq.map((f) => `**${f.q}**\n${f.a}`).join("\n\n")}`);
   return `# The Gray Dome – full guide text\n\n${LLMS_ABOUT}\n\n---\n\n${[...he, ...en].join("\n\n---\n\n")}\n`;
 }
 

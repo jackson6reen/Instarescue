@@ -86,7 +86,6 @@ const PAGES = [
   },
   {
     slug: "instagram-recovery",
-    en: "/en/facebook-recovery/",
     title: "שחזור חשבון אינסטגרם שנפרץ, נחסם או הושבת",
     seo: "שחזור חשבון אינסטגרם שנפרץ או הושבת | The Gray Dome",
     desc: "פרצו לכם לאינסטגרם, הפורץ הפעיל אימות דו-שלבי או שהחשבון הושבת? מה לעשות לבד קודם, ומתי ליווי מקצועי שווה את זה. בדיקה ראשונית חינם, מחיר ברור מראש.",
@@ -195,7 +194,7 @@ function render(p) {
   return `<!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="UTF-8">
 ${ANALYTICS}<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>${esc(p.seo)}</title><meta name="description" content="${esc(p.desc)}"><link rel="canonical" href="${url}"><link rel="alternate" hreflang="he" href="${url}"><link rel="alternate" hreflang="en" href="${SITE}${p.en || `/en/${p.slug}/`}"><link rel="alternate" hreflang="x-default" href="${url}">
+<title>${esc(p.seo)}</title><meta name="description" content="${esc(p.desc)}"><link rel="canonical" href="${url}"><link rel="alternate" hreflang="he" href="${url}"><link rel="alternate" hreflang="en" href="${SITE}${p.en || `/en/${p.slug}/`}"><link rel="alternate" hreflang="x-default" href="${SITE}${p.en || `/en/${p.slug}/`}">
 <meta property="og:title" content="${esc(p.seo)}"><meta property="og:description" content="${esc(p.desc)}"><meta property="og:url" content="${url}"><meta property="og:locale" content="he_IL">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;800&display=swap" rel="stylesheet">
 <style>${CSS}</style>

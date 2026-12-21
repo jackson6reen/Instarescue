@@ -1,7 +1,8 @@
 // מאמרי יסוד שנכתבו ידנית. מיובאים עם: node bot/generate.mjs --import
 // כל מאמר מטרגט אשכול מילות מפתח מהמחקר (Keyword Planner + SERP של המתחרים, נובמבר 2026).
 import A2 from "./articles-2.mjs";
-export default [...A2,
+import A3 from "./articles-3.mjs";
+export default [...A3, ...A2,
 {
   kw: "שירות לקוחות פייסבוק ישראל",
   slug: "meta-support-contact-israel",

@@ -308,7 +308,8 @@ function heToEn(p) {
 }
 function enToHe(p) {
   const rest = p.replace(/^\\/en(\\/|$)/, "/");
-  return rest === "/" || heToEn(rest) ? (rest.endsWith("/") ? rest : rest + "/") : "/";
+  // Only pages that have a Hebrew twin are switched; English-only pages are never redirected.
+  return rest === "/" || heToEn(rest) ? (rest.endsWith("/") ? rest : rest + "/") : null;
 }
 
 export default function middleware(request) {

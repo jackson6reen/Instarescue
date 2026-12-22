@@ -1,0 +1,28 @@
+{
+  "source": "Google Trends, worldwide, past 12 months (pulled 2026-12-22). Values: top = relative interest (100 = max), rising = growth.",
+  "targets": [
+    {"kw": "instagram account hacked no email or phone number", "trend": "rising +1,900%", "page": "/en/blog/instagram-hacked-no-email-or-phone/"},
+    {"kw": "your password may be hacked instagram", "trend": "rising +1,950%", "page": "/en/blog/instagram-hacked-no-email-or-phone/"},
+    {"kw": "meta outreach form", "trend": "breakout", "page": "/en/blog/instagram-hacked-no-email-or-phone/"},
+    {"kw": "instagram com hacked account recovery", "trend": "rising +600%", "page": "/en/blog/instagram-hacked-no-email-or-phone/"},
+    {"kw": "instagram hacked recovery", "trend": "rising +190%", "page": "/en/instagram-recovery/"},
+    {"kw": "instagram account recovery", "trend": "rising +170%", "page": "/en/instagram-recovery/"},
+    {"kw": "hacked instagram account", "trend": "top 100", "page": "/en/blog/instagram-hacked-what-to-do/"},
+    {"kw": "my instagram was hacked", "trend": "top 39", "page": "/en/blog/instagram-hacked-what-to-do/"},
+    {"kw": "instagram suspended my account", "trend": "top 100", "page": "/en/blog/instagram-account-suspended-appeal/"},
+    {"kw": "instagram appeal suspended account", "trend": "top 74", "page": "/en/blog/instagram-account-suspended-appeal/"},
+    {"kw": "instagram suspended account recovery appeal link", "trend": "rising +120%", "page": "/en/blog/instagram-account-suspended-appeal/"},
+    {"kw": "why was my instagram account suspended for no reason", "trend": "rising +60%", "page": "/en/blog/instagram-account-suspended-appeal/"},
+    {"kw": "we disabled your account instagram how to recover", "trend": "breakout", "page": "/en/blog/instagram-account-suspended-appeal/"},
+    {"kw": "facebook disabled account appeal", "trend": "top 100", "page": "/en/blog/facebook-account-disabled-how-to-get-it-back/"},
+    {"kw": "my personal facebook account is suspended or disabled", "trend": "rising +200%", "page": "/en/blog/facebook-account-disabled-how-to-get-it-back/"},
+    {"kw": "facebook request review disabled account", "trend": "rising +50%", "page": "/en/blog/facebook-account-disabled-how-to-get-it-back/"},
+    {"kw": "permanently disabled facebook account", "trend": "rising +40%", "page": "/en/blog/facebook-account-disabled-how-to-get-it-back/"},
+    {"kw": "my facebook account was disabled how do i get it back", "trend": "rising +40%", "page": "/en/blog/facebook-account-disabled-how-to-get-it-back/"},
+    {"kw": "what to do if your facebook page has been hacked", "trend": "rising +180%", "page": "/en/blog/facebook-hacked-recovery/"},
+    {"kw": "recover hacked facebook account", "trend": "top 16", "page": "/en/blog/facebook-hacked-recovery/"},
+    {"kw": "whatsapp got hacked what to do", "trend": "rising +90%", "page": "/en/blog/whatsapp-blocked-what-to-do/"},
+    {"kw": "my whatsapp has been hacked what do i do", "trend": "rising +100%", "page": "/en/blog/whatsapp-account-recovery-guide/"}
+  ],
+  "negative_keywords_for_ads": ["how to hack", "how to hacked", "hack instagram", "whatsapp hack", "can whatsapp be hacked", "is facebook down", "google account recovery", "gmail recovery", "hmrc"]
+}

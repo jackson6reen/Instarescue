@@ -1,7 +1,8 @@
 // English (US) versions of the guides. Same slugs as the Hebrew articles, served under /en/blog/<slug>/.
 // Built by: node bot/en.mjs
 import EN2 from "./articles-en-2.mjs";
-export default [...EN2,
+import ENONLY from "./articles-en-only.mjs";
+export default [...ENONLY, ...EN2,
 {
   slug: "instagram-hacked-what-to-do",
   title: "Instagram Hacked? What to Do Right Now – Step-by-Step Recovery Guide",

@@ -11,7 +11,7 @@ const SITE = "https://thegraydome.com";
 const WA = "972502843811";
 const AUTHOR = "The Gray Dome Team";
 const posts = JSON.parse(fs.readFileSync(path.join(ROOT, "bot/posts.json"), "utf8"));
-const dateOf = (slug) => posts.find((p) => p.slug === slug)?.date || "2026-12-02";
+const dateOf = (slug) => ARTICLES.find((a) => a.slug === slug)?.date || posts.find((p) => p.slug === slug)?.date || "2026-12-02";
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const wa = (m) => `https://wa.me/${WA}?text=${encodeURIComponent(m || "Hi, I need help with my account")}`;
@@ -47,13 +47,13 @@ function head({ title, desc, url, heUrl, schema, type = "website" }) {
 <html lang="en" dir="ltr"><head><meta charset="UTF-8">
 ${ANALYTICS}<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}">
-<link rel="alternate" hreflang="en" href="${url}"><link rel="alternate" hreflang="he" href="${heUrl}"><link rel="alternate" hreflang="x-default" href="${url}">
+${heUrl ? `<link rel="alternate" hreflang="en" href="${url}"><link rel="alternate" hreflang="he" href="${heUrl}"><link rel="alternate" hreflang="x-default" href="${url}">` : ""}
 <meta property="og:type" content="${type}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:locale" content="en_US"><meta property="og:site_name" content="The Gray Dome">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
 <style>${CSS}</style>
 ${schema.map((s) => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join("\n")}
 </head><body>
-<header class="top"><div class="in"><a class="logo" href="/en/">The Gray Dome</a><nav><a href="/en/instagram-recovery/">Instagram</a><a href="/en/facebook-recovery/">Facebook</a><a href="/en/whatsapp-recovery/">WhatsApp</a><a href="/en/blog/">Guides</a><a href="${new URL(heUrl).pathname}" hreflang="he" lang="he" onclick="${setLang("he")}">עברית</a></nav></div></header>`;
+<header class="top"><div class="in"><a class="logo" href="/en/">The Gray Dome</a><nav><a href="/en/instagram-recovery/">Instagram</a><a href="/en/facebook-recovery/">Facebook</a><a href="/en/whatsapp-recovery/">WhatsApp</a><a href="/en/blog/">Guides</a><a href="${heUrl ? new URL(heUrl).pathname : "/blog/"}" hreflang="he" lang="he" onclick="${setLang("he")}">עברית</a></nav></div></header>`;
 }
 
 const foot = (msg) => `<a class="wa-float" href="${wa(msg)}" target="_blank" rel="noopener">💬 WhatsApp us</a></body></html>\n`;
@@ -96,6 +96,14 @@ const SERVICES = [
 <li><strong>Attempts are limited.</strong> Failed verifications and rushed appeals can lock options for days, and a rejected appeal can make the disabling permanent.</li>
 <li><strong>The right route matters.</strong> A hacked-then-disabled account often needs the hacked-account flow first, then the appeal – not the other way around.</li>
 <li><strong>Business assets are complex.</strong> Business Manager, Pages and ad accounts each have their own status and review path.</li>
+</ul>
+<h2>Free guides</h2>
+<ul>
+<li><a href="/en/blog/facebook-account-disabled-how-to-get-it-back/">My Facebook account was disabled – how do I get it back?</a></li>
+<li><a href="/en/blog/facebook-hacked-recovery/">Facebook hacked – step-by-step recovery</a></li>
+<li><a href="/en/blog/facebook-confirm-identity-id/">Facebook asking you to confirm your identity</a></li>
+<li><a href="/en/blog/business-portfolio-restricted/">Business portfolio (Business Manager) restricted</a></li>
+<li><a href="/en/blog/meta-support-phishing-page-disabled/">The "Meta Support" phishing scam</a></li>
 </ul>`,
     faq: [
       ["Do you work with Meta?", "No. We're an independent service, not affiliated with Meta. We know the official processes and guide you through them."],
@@ -128,6 +136,8 @@ const SERVICES = [
 </div>
 <h2>Free guides</h2>
 <ul>
+<li><a href="/en/blog/instagram-hacked-no-email-or-phone/">Instagram hacked with no email or phone number</a></li>
+<li><a href="/en/blog/instagram-account-suspended-appeal/">Instagram suspended my account – how to appeal</a></li>
 <li><a href="/en/blog/instagram-hacked-what-to-do/">Instagram hacked – what to do right now</a></li>
 <li><a href="/en/blog/instagram-email-changed-by-hacker/">Instagram email changed by the hacker</a></li>
 <li><a href="/en/blog/facebook-login-code-another-device/">Asked for a code from another device</a></li>
@@ -202,7 +212,7 @@ function renderArticle(a, related) {
   let n = 0;
   const mid = cta(a.wa_message, "Is your case more complicated?", "Message us on WhatsApp with what happened. We'll tell you honestly whether it can be fixed – and what you can do yourself.", "Send your case on WhatsApp");
   const body = a.body_html.replace(/<h2/gi, (m) => (++n === 3 ? mid + m : m));
-  return `${head({ title: a.seo_title, desc: a.meta_description, url, heUrl: `${SITE}/blog/${a.slug}/`, schema, type: "article" })}
+  return `${head({ title: a.seo_title, desc: a.meta_description, url, heUrl: a.enOnly ? null : `${SITE}/blog/${a.slug}/`, schema, type: "article" })}
 <main><nav class="crumbs"><a href="/en/">Home</a> › <a href="/en/blog/">Guides</a></nav>
 <article><h1>${esc(a.title)}</h1><div class="meta">By ${AUTHOR} · Updated ${enDate(date)}</div>
 ${body}
@@ -279,7 +289,7 @@ ${cta(msg)}
 
 // ---------- Middleware (geo routing) ----------
 function renderMiddleware() {
-  const slugs = ARTICLES.map((a) => a.slug);
+  const slugs = ARTICLES.filter((a) => !a.enOnly).map((a) => a.slug);
   return `// Generated by bot/en.mjs – do not edit by hand.
 // Visitors from Israel see Hebrew; visitors from any other country see the English site (/en/...).
 // An explicit choice in the language switcher (cookie tgd_lang) always wins. Search engines and AI crawlers are never redirected.

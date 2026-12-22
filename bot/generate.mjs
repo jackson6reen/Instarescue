@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 import { ANALYTICS } from "./analytics.mjs";
 import EN_ARTICLES from "./articles-en.mjs";
 import HE_ARTICLES from "./articles.mjs";
-const EN_SLUGS = new Set(EN_ARTICLES.map((a) => a.slug));
+const EN_SLUGS = new Set(EN_ARTICLES.filter((a) => !a.enOnly).map((a) => a.slug));
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -203,7 +203,7 @@ function renderIndex(posts) {
 
 function renderSitemap(posts) {
   // Each Hebrew page is paired with its English twin (hreflang he / en / x-default=en).
-  const EN_SET = new Set(EN_ARTICLES.map((a) => a.slug));
+  const EN_SET = EN_SLUGS;
   const pair = (he, en) => (en ? { he: SITE + he, en: SITE + en } : null);
   const he = [
     { p: "/", pr: "1.0", alt: pair("/", "/en/") },
@@ -215,7 +215,7 @@ function renderSitemap(posts) {
     { p: "/en/", pr: "0.9", alt: pair("/", "/en/") },
     ...["instagram-recovery", "facebook-recovery", "whatsapp-recovery"].map((s) => ({ p: `/en/${s}/`, pr: "0.8", alt: pair(`/${s}/`, `/en/${s}/`) })),
     { p: "/en/blog/", pr: "0.7", alt: pair("/blog/", "/en/blog/") },
-    ...EN_ARTICLES.map((a) => ({ p: `/en/blog/${a.slug}/`, lm: posts.find((x) => x.slug === a.slug)?.date, pr: "0.6", alt: pair(`/blog/${a.slug}/`, `/en/blog/${a.slug}/`) })),
+    ...EN_ARTICLES.map((a) => ({ p: `/en/blog/${a.slug}/`, lm: a.date || posts.find((x) => x.slug === a.slug)?.date, pr: a.enOnly ? "0.8" : "0.6", alt: a.enOnly ? null : pair(`/blog/${a.slug}/`, `/en/blog/${a.slug}/`) })),
   ];
   const links = (alt) => alt ? `\n    <xhtml:link rel="alternate" hreflang="he" href="${alt.he}"/>\n    <xhtml:link rel="alternate" hreflang="en" href="${alt.en}"/>\n    <xhtml:link rel="alternate" hreflang="x-default" href="${alt.en}"/>\n  ` : "";
   const row = (u) => `  <url><loc>${SITE}${u.p}</loc>${u.lm ? `<lastmod>${u.lm}</lastmod>` : ""}<priority>${u.pr}</priority>${links(u.alt)}</url>`;

@@ -250,6 +250,9 @@ for a, b in css_fixes:
     if a not in out: print("CSS rule not found:", a[:50], file=sys.stderr)
     out = out.replace(a, b)
 
+# English labels are longer than Hebrew: keep nav items on one line
+out = out.replace("</style>", "  nav ul a, .logo-text, .partner-badge, .nav-cta { white-space: nowrap; }\n  nav ul { gap: 24px; }\n  @media (max-width: 1180px) { .partner-badge { display: none; } nav { padding: 16px 32px; } }\n</style>", 1)
+
 left = sorted(set(m.strip() for m in re.findall(r">([^<>]*[\u0590-\u05FF][^<>]*)<", out) if m.strip() not in ("עברית",)))
 if left: print("UNTRANSLATED:", *left, sep="\n  ", file=sys.stderr)
 (ROOT / "en").mkdir(exist_ok=True)

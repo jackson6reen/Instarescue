@@ -40,6 +40,7 @@ details{background:var(--card);border:1px solid var(--border);border-radius:12px
 .steps li:before{content:counter(s);position:absolute;left:16px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;text-align:center;line-height:28px;font-size:15px}
 .wa-float{position:fixed;bottom:18px;right:18px;background:var(--wa);color:#fff;border-radius:999px;padding:12px 18px;font-weight:700;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.18)}`;
 
+const DISCLAIMER_LINK = ' <a href="/en/agreement/">Client agreement &amp; privacy policy</a>.';
 const DISCLAIMER = "The Gray Dome is an independent service and is not affiliated with, endorsed by, or acting on behalf of Meta, Facebook, Instagram or WhatsApp. We never ask for your password or verification codes, and no outcome is guaranteed.";
 
 function head({ title, desc, url, heUrl, schema, type = "website" }) {
@@ -67,7 +68,8 @@ const PRICING = `<h2>Pricing</h2>
 <li><strong>Free case review.</strong> Tell us on WhatsApp what happened and send screenshots of what you see.</li>
 <li><strong>Honest answer + quote in USD.</strong> If you can fix it yourself, we'll tell you how – free. If it needs our help, you get a fixed price and the scope in writing.</li>
 <li><strong>You decide.</strong> Nothing is charged until you've accepted the quote and the written terms.</li>
-</ol>`;
+</ol>
+<p>Full terms, including our refund policy: <a href="/en/agreement/">client service agreement</a>.</p>`;
 
 const TRUST = `<div class="trust"><strong>How we work:</strong> we never ask for your password or 2FA codes, we never "hack back" or bypass security, and we only use the platforms' official recovery and appeal processes – you take the actions from your own device while we guide you. No one can honestly guarantee a recovery, and we won't either.</div>`;
 
@@ -192,7 +194,7 @@ ${TRUST}
 <h2>Frequently asked questions</h2>
 ${p.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("\n")}
 ${cta(p.msg, "Send us your case", "A short description and a screenshot are enough to start.", "Message us on WhatsApp")}
-<p class="note">${DISCLAIMER}</p>
+<p class="note">${DISCLAIMER}${DISCLAIMER_LINK}</p>
 </main>${foot(p.msg)}`;
 }
 
@@ -283,7 +285,7 @@ ${PRICING}
 <h2>Frequently asked questions</h2>
 ${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("\n")}
 ${cta(msg)}
-<p class="note">${DISCLAIMER}</p>
+<p class="note">${DISCLAIMER}${DISCLAIMER_LINK}</p>
 </main>${foot(msg)}`;
 }
 
@@ -338,7 +340,7 @@ const write = (rel, html) => {
   fs.writeFileSync(f, html);
   console.log("built:", "/" + rel + (rel ? "/" : ""));
 };
-write("en", renderHome());
+// /en/ homepage is built from the Hebrew template by bot/build-en-home.py
 for (const s of SERVICES) write(`en/${s.slug}`, renderService(s));
 write("en/blog", renderBlogIndex());
 ARTICLES.forEach((a, i) => {

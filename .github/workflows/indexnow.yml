@@ -1,0 +1,19 @@
+name: IndexNow ping
+on:
+  workflow_dispatch:
+    inputs:
+      paths:
+        description: "Space-separated paths, e.g. /en/ /en/blog/x/"
+        required: true
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: |
+          urls=""
+          for p in ${{ github.event.inputs.paths }}; do urls="$urls https://thegraydome.com$p"; done
+          node bot/indexnow.mjs $urls

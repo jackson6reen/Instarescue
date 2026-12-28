@@ -3,7 +3,8 @@
 import EN2 from "./articles-en-2.mjs";
 import ENONLY from "./articles-en-only.mjs";
 import ENUS from "./articles-en-us.mjs";
-export default [...ENUS, ...ENONLY, ...EN2,
+import { applyOverrides } from "./seo-overrides-en.mjs";
+export default applyOverrides([...ENUS, ...ENONLY, ...EN2,
 {
   slug: "instagram-hacked-what-to-do",
   title: "Instagram Hacked? What to Do Right Now – Step-by-Step Recovery Guide",
@@ -830,4 +831,4 @@ export default [...ENUS, ...ENONLY, ...EN2,
     { q: "My account was deleted for a violation. Can I cancel it?", a: "Not through a regular deletion cancellation. That's disabling, and you appeal it from the disabled-account screen." }
   ]
 }
-];
+]);

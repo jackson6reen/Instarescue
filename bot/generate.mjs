@@ -216,7 +216,7 @@ function renderSitemap(posts) {
     ...["instagram-recovery", "facebook-recovery", "whatsapp-recovery"].map((s) => ({ p: `/en/${s}/`, pr: "0.8", alt: pair(`/${s}/`, `/en/${s}/`) })),
     ...["account-recovery-usa", "account-recovery-canada"].map((s) => ({ p: `/en/${s}/`, pr: "0.9", alt: null })),
     { p: "/en/blog/", pr: "0.7", alt: pair("/blog/", "/en/blog/") },
-    ...EN_ARTICLES.map((a) => ({ p: `/en/blog/${a.slug}/`, lm: a.date || posts.find((x) => x.slug === a.slug)?.date, pr: a.enOnly ? "0.8" : "0.6", alt: a.enOnly ? null : pair(`/blog/${a.slug}/`, `/en/blog/${a.slug}/`) })),
+    ...EN_ARTICLES.map((a) => ({ p: `/en/blog/${a.slug}/`, lm: a.updated || a.date || posts.find((x) => x.slug === a.slug)?.date, pr: a.enOnly ? "0.8" : "0.6", alt: a.enOnly ? null : pair(`/blog/${a.slug}/`, `/en/blog/${a.slug}/`) })),
   ];
   const links = (alt) => alt ? `\n    <xhtml:link rel="alternate" hreflang="he" href="${alt.he}"/>\n    <xhtml:link rel="alternate" hreflang="en" href="${alt.en}"/>\n    <xhtml:link rel="alternate" hreflang="x-default" href="${alt.en}"/>\n  ` : "";
   const row = (u) => `  <url><loc>${SITE}${u.p}</loc>${u.lm ? `<lastmod>${u.lm}</lastmod>` : ""}<priority>${u.pr}</priority>${links(u.alt)}</url>`;

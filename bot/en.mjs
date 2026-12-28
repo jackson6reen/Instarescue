@@ -210,6 +210,8 @@ const SERVICES = [
 <li><a href="/en/blog/instagram-business-account-hacked-small-business/">Business Instagram hacked – small business checklist</a></li>
 <li><a href="/en/blog/facebook-account-disabled-how-to-get-it-back/">Facebook account disabled – how to get it back</a></li>
 <li><a href="/en/blog/facebook-marketplace-access-disabled-appeal/">Facebook Marketplace access removed</a></li>
+<li><a href="/en/blog/business-manager-ad-account-blocked/">Business Manager restricted or ad account disabled</a></li>
+<li><a href="/en/blog/instagram-hacked-what-to-do/">My Instagram was hacked – how to get it back</a></li>
 </ul>`,
     faq: [
       ["Do you serve clients across the US?", "Yes – all 50 states. Everything happens on WhatsApp, and we reply across Eastern, Central, Mountain and Pacific time."],
@@ -243,6 +245,8 @@ const SERVICES = [
 <li><a href="/en/blog/facebook-instagram-support-phone-number/">Is there a Facebook or Instagram phone number in Canada?</a></li>
 <li><a href="/en/blog/instagram-account-suspended-appeal/">Instagram suspended my account – how to appeal</a></li>
 <li><a href="/en/blog/instagram-business-account-hacked-small-business/">Business Instagram hacked – checklist</a></li>
+<li><a href="/en/blog/business-manager-ad-account-blocked/">Business Manager restricted or ad account disabled</a></li>
+<li><a href="/en/blog/whatsapp-account-recovery-guide/">How to recover a WhatsApp account</a></li>
 </ul>`,
     faq: [
       ["Do you serve all provinces?", "Yes. We work with clients across Canada on WhatsApp, in English."],
@@ -278,7 +282,7 @@ function renderArticle(a, related) {
   const url = `${SITE}/en/blog/${a.slug}/`;
   const date = dateOf(a.slug);
   const schema = [
-    { "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.meta_description, datePublished: date, dateModified: date, inLanguage: "en-US",
+    { "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.meta_description, datePublished: date, dateModified: a.updated || date, inLanguage: "en-US",
       mainEntityOfPage: url, author: { "@type": "Organization", name: AUTHOR }, publisher: org },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/en/" },
@@ -291,7 +295,7 @@ function renderArticle(a, related) {
   const body = a.body_html.replace(/<h2/gi, (m) => (++n === 3 ? mid + m : m));
   return `${head({ title: a.seo_title, desc: a.meta_description, url, heUrl: a.enOnly ? null : `${SITE}/blog/${a.slug}/`, schema, type: "article" })}
 <main><nav class="crumbs"><a href="/en/">Home</a> › <a href="/en/blog/">Guides</a></nav>
-<article><h1>${esc(a.title)}</h1><div class="meta">By ${AUTHOR} · Updated ${enDate(date)}</div>
+<article><h1>${esc(a.title)}</h1><div class="meta">By ${AUTHOR} · Updated ${enDate(a.updated || date)}</div>
 ${body}
 <section><h2>Frequently asked questions</h2>${a.faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("")}</section>
 </article>

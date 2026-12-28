@@ -3613,6 +3613,32 @@ A temporary ban (with a timer) ends on its own and is usually caused by unoffici
 
 - Review linked devices regularly.
 
+## Account "in review": when will WhatsApp be restored?
+
+If you requested a review of a ban, WhatsApp shows that the review is in progress. There's no official fixed timeline – some people get an answer within hours, others after several days. While you wait:
+
+- Don't uninstall and reinstall again and again, and don't register the number on another phone. It doesn't speed anything up.
+
+- Check the app and your SMS – the answer arrives there.
+
+- A temporary ban with a timer ends on its own when the timer runs out. A review won't make it faster.
+
+- WhatsApp Business: if your business depends on the number, prepare a short, factual explanation of how you use WhatsApp with customers (opt-in, no bulk messages to people who didn't ask).
+
+## Quick answers: "how do I get back my WhatsApp account?"
+
+ | Situation | What to do
+
+ | Same number, new phone | Install WhatsApp, verify the number by SMS, restore the backup.
+
+ | Phone lost or stolen | Get a replacement SIM with the same number from your carrier, then verify on a new phone.
+
+ | Asked for a PIN you don't know | Use "Forgot PIN" – with a recovery email it resets right away, without one after a waiting period.
+
+ | Someone else is using your account | Verify your number again by SMS – that logs them out.
+
+ | "This account is not allowed to use WhatsApp" | Request a review from the ban screen and wait for the answer.
+
 ## When to get help
 
 Most cases are solvable on your own with this guide. Help makes sense when the hacker still controls the account after you've tried, when it's a WhatsApp Business account your business depends on, or when a review was rejected. We review the case, tell you honestly if you can fix it yourself, and quote a price in USD before starting – no codes requested. Details on our WhatsApp recovery page.
@@ -3632,6 +3658,12 @@ You have to wait 7 days, then the option to reset the account appears. Messages 
 
 **How long can I recover a WhatsApp account deactivated after losing my phone?**
 An account deactivated through a lost/stolen request stays deactivated for 30 days. Verify again within that time to get it back; after that it's deleted.
+
+**When will my WhatsApp be restored after a review?**
+There's no fixed timeline. Many reviews are answered within hours to a few days. Don't reinstall repeatedly while you wait.
+
+**Can I get my WhatsApp account back after deleting it?**
+You can register the same number again, but chats come back only from a backup you made before deleting.
 
 ---
 
@@ -3843,7 +3875,7 @@ Not necessarily. It gives access to support, but there's no guaranteed outcome f
 
 ---
 
-# Business Manager or Ad Account Disabled? A Guide for Advertisers and Business Owners
+# Facebook Business Manager Restricted or Ad Account Disabled? How to Fix It
 URL: https://thegraydome.com/en/blog/business-manager-ad-account-blocked/
 Language: English
 
@@ -3933,6 +3965,42 @@ A common scenario: a business owner clicks a "your Page will be disabled" messag
 
 - Never click "appeal" links in messages. Check status only in Business Support Home.
 
+## Business Manager restricted vs. ad account disabled vs. profile restricted
+
+These look similar but are fixed in different places. Check which one you have before doing anything:
+
+ | What you see | What's restricted | Where to act
+
+ | "Your business portfolio is restricted from advertising" / Business Manager restricted | The whole Business portfolio: all its ad accounts stop | Business Support Home → the business → Request review
+
+ | "Ad account disabled" / "Your ad account has been restricted" | One ad account | Business Support Home → the ad account → Request review
+
+ | "You're restricted from advertising" on your personal profile | You as a person – every business you manage is affected | Business Support Home → your profile → Request review (identity confirmation is common)
+
+ | Facebook Page restricted | The Page, not necessarily the ads | Page quality / Business Support Home → the Page
+
+A restricted profile is the most common hidden cause of a "Business Manager disabled" problem: until the admin's own profile is cleared, reviews of the business or its ad accounts often fail. Start with the person, then the business, then the ad accounts.
+
+## "Disabled – ineligible for review": what it means
+
+When Business Support Home shows that an asset is disabled and the review option is gone or marked as not eligible, it usually means the decision was already reviewed or the time to request one has passed. You can't submit another standard review from that screen. What's still worth checking:
+
+- Other assets in the chain. Is the admin's profile restricted? Is another admin able to see a review option you can't?
+
+- Support channels for advertisers. Active advertisers and Meta Verified for Business subscribers may have access to support chat, where an agent can explain the status.
+
+- A hack behind the restriction. If the account was restricted because a hacker ran ads, say so clearly and document the dates and charges.
+
+What not to do: open a new Business portfolio with the same people and payment methods to get around it. Meta can link them, and the new one may be restricted too.
+
+## How long does a Business Manager review take?
+
+Meta doesn't publish a fixed time. Many reviews are answered within a day or two; some take longer, especially when identity confirmation is involved. Submit once, check Business Support Home and your email daily, and don't send duplicate requests.
+
+## US and Canadian businesses: if a hacker ran ads on your card
+
+Call your bank or card issuer first and dispute the unauthorized charges – there are time limits. Then remove unknown people, partners and payment methods from the Business portfolio once you have access. Where to report it (FTC, IC3, Canadian Anti-Fraud Centre).
+
 ## Help for businesses
 
 We work with Meta ad accounts day to day and know the common restriction causes and the fixes to make before requesting review. If your ad account or Business Manager is restricted, send us your case – see our Facebook and business account recovery page.
@@ -3952,6 +4020,15 @@ Block the charges with your card issuer. Then recover access and remove unknown 
 
 **Does organic posting continue when the ad account is restricted?**
 In most cases yes. An advertising restriction doesn't block organic posting unless the whole business was disabled.
+
+**What does 'disabled – ineligible' mean on my ad account?**
+Usually that the decision was already reviewed or the review window has closed, so a standard review isn't available from that screen. Check whether the admin's profile is restricted and whether you have access to advertiser support.
+
+**Why is my Business Manager restricted when I didn't run any ads?**
+Often because an admin's personal profile is restricted, the business was flagged by automated checks, or a hacker gained access. Check Business Support Home for the asset and the reason.
+
+**How long does a Business Manager review take?**
+There's no fixed time. Many are answered within a day or two; some take longer. Submit once and don't send duplicate requests.
 
 ---
 
@@ -4111,6 +4188,20 @@ Common pattern: a fake page with your logo offering a "sale", taking payment and
 
 - Strengthen your real account: complete bio, link to your website, and for a business, Meta business verification – so it's easy to tell them apart.
 
+## Where to find the official impersonation report forms
+
+- Instagram: in the Instagram Help Center, search "Report an impersonation account". The form lets you report even without an Instagram account, and asks whether the fake account is pretending to be you, someone you represent, or a celebrity/brand.
+
+- Facebook: in the Facebook Help Center, search "Report an impostor account" (also available if you don't have Facebook or can't log in).
+
+- In the app (fastest if you have an account): open the fake profile → ⋯ → Report → "Pretending to be someone" → "Me".
+
+You'll usually be asked for a photo of a government-issued ID. Upload it only through these official forms – never send it to someone who contacts you offering to "remove the fake account".
+
+## How long does removal take?
+
+Often a few days, sometimes longer. You'll get a notification or an email with the decision. If the report is rejected, check that you chose "Me" (not "someone I know"), that your ID matches the name on your account, and report once more from a different route (form instead of app, or the reverse).
+
 ## When help makes sense
 
 If the report was rejected, the impersonator keeps opening new accounts, or it's hurting your business – we help build a well-documented report with the right evidence and lock down your real accounts. Send us your case.
@@ -4130,6 +4221,12 @@ Yes. A parent or authorized representative can report through the impersonation 
 
 **Someone is impersonating my business and taking customers' money. What do I do?**
 Report business impersonation, post a warning on your real account, and affected customers should contact their card issuer and report to the FTC.
+
+**Where is the Instagram impersonation form?**
+In the Instagram Help Center: search 'Report an impersonation account'. You can use it even without an Instagram account.
+
+**How long does it take Instagram to remove an impersonation account?**
+Often a few days, sometimes longer. You'll receive the decision by notification or email.
 
 ---
 
@@ -4193,6 +4290,32 @@ Right after the code arrives, a message follows – often from a friend or relat
 
 - A monthly check of logged-in devices on every account.
 
+## "Enter the code displayed in the app or on the device you're signing in to" – what this screen means
+
+This message appears during a Meta login (Facebook, Instagram, Messenger or Meta accounts) when a login needs to be approved. It also warns: never use a code sent by someone else. Here's how to read it:
+
+- You're the one logging in: the code is shown on a device where you're already signed in, or sent to you. Type it on the new device and carry on.
+
+- You're not logging in, but someone sends you a code or asks you for one: it's a takeover attempt. The "code" lets their device into your account.
+
+- You see a login request you didn't make: choose "This wasn't me" if it's offered, then change your password.
+
+## Other messages people search for
+
+ | Message | What it usually means
+
+ | "A message with a verification code has been sent to your other devices" | Someone (maybe you) is logging in on a new device; the code went to a device already signed in.
+
+ | "We sent you a security code" / "We sent a code to your phone number" | A login or password reset was started with your email or number.
+
+ | "Your Messenger verification code is…" | A Messenger or Facebook login with your number – if it wasn't you, don't share it.
+
+ | "Incorrect verification code" | The code expired or was mistyped. Request a new one only if you're the one logging in.
+
+## Codes from other services (Google, Shop, Square, banks)
+
+The same rule applies to every service: a code you didn't request means someone entered your phone number or email – sometimes a typo, sometimes an attack. Don't reply, don't share it, and if it's an account you use, change its password and turn on two-factor authentication. If you keep getting codes from a service you don't use, someone may be using your number by mistake; it usually stops on its own.
+
 ## Want us to check for you?
 
 If codes keep coming, or you're not sure whether someone's already in – we go through your accounts with you and lock them down, without asking for passwords. Talk to us.
@@ -4212,6 +4335,12 @@ On WhatsApp – re-verify your number to log the hacker out. On Instagram and Fa
 
 **Codes keep arriving every day. Is it dangerous?**
 Yes, it means someone keeps trying. Two-step verification with a PIN or authenticator app blocks them even if they have your number or password.
+
+**Why do I keep getting verification codes I didn't ask for?**
+Someone keeps entering your phone number or email – by mistake or as a takeover attempt. As long as you don't share the codes, they can't get in. Turn on two-factor authentication and use a strong, unique password.
+
+**Can someone hack me just by sending me a code?**
+No. The code only helps them if you give it to them or type it into a page they send you.
 
 ---
 
@@ -4371,6 +4500,30 @@ That's not a regular deletion but disabling. You appeal from the disabled-accoun
 
 - Two-factor authentication, so a hacker can't get in and delete it.
 
+## "Cancellation of deletion request failed" – what to do
+
+- Update the app or try from a browser (instagram.com / facebook.com) instead of the app.
+
+- Log in with the username rather than the email or phone number.
+
+- Forgot the password? Reset it first, then log in – the cancellation option appears after a successful login.
+
+- Wait a few hours and try once more. Repeated attempts in a short time can trigger a temporary block.
+
+- Still failing and the 30 days are running out? Use the Help Center's login help from the login screen, and keep screenshots of the error with dates.
+
+## How long after deleting can you get it back?
+
+ | Action | Can you get it back?
+
+ | Deactivated (temporarily) | Yes, any time – just log in.
+
+ | Deletion requested, under 30 days | Yes – log in and cancel the deletion.
+
+ | Deletion requested, over 30 days | No. The account and its content are permanently removed.
+
+ | Disabled for violations ("we disabled your account") | That's not a deletion – appeal within the time shown on the notice.
+
 ## Not sure what state your account is in?
 
 If you don't know whether the account was deleted, disabled or hacked – send us a screenshot of what you see, and we'll tell you honestly whether there's anything to do and what you can do yourself. Contact us on WhatsApp.
@@ -4390,3 +4543,9 @@ If 30 days haven't passed, regain access through the hacked-account route and th
 
 **My account was deleted for a violation. Can I cancel it?**
 Not through a regular deletion cancellation. That's disabling, and you appeal it from the disabled-account screen.
+
+**How long after deleting Instagram can you get it back?**
+You have 30 days from the deletion request to log in and cancel it. After that, the account is permanently deleted.
+
+**Why does cancelling my deletion request fail?**
+Usually an outdated app, a login problem or too many attempts. Update the app or use a browser, reset the password if needed, and try again a few hours later.

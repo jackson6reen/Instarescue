@@ -3993,10 +3993,6 @@ When Business Support Home shows that an asset is disabled and the review option
 
 What not to do: open a new Business portfolio with the same people and payment methods to get around it. Meta can link them, and the new one may be restricted too.
 
-## How long does a Business Manager review take?
-
-Meta doesn't publish a fixed time. Many reviews are answered within a day or two; some take longer, especially when identity confirmation is involved. Submit once, check Business Support Home and your email daily, and don't send duplicate requests.
-
 ## US and Canadian businesses: if a hacker ran ads on your card
 
 Call your bank or card issuer first and dispute the unauthorized charges – there are time limits. Then remove unknown people, partners and payment methods from the Business portfolio once you have access. Where to report it (FTC, IC3, Canadian Anti-Fraud Centre).

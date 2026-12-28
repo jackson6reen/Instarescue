@@ -108,7 +108,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/facebook-confirm-identity-id/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/facebook-confirm-identity-id/"/>
   </url>
-  <!-- English – every other country -->
+  <!-- English – United States & Canada -->
   <url><loc>https://thegraydome.com/en/</loc><priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/"/>
@@ -129,11 +129,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/whatsapp-recovery/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/whatsapp-recovery/"/>
   </url>
+  <url><loc>https://thegraydome.com/en/account-recovery-usa/</loc><priority>0.9</priority></url>
+  <url><loc>https://thegraydome.com/en/account-recovery-canada/</loc><priority>0.9</priority></url>
   <url><loc>https://thegraydome.com/en/blog/</loc><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="he" href="https://thegraydome.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thegraydome.com/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/blog/"/>
   </url>
+  <url><loc>https://thegraydome.com/en/blog/account-recovery-service-legit-or-scam/</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thegraydome.com/en/blog/instagram-account-recovery-cost/</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thegraydome.com/en/blog/facebook-instagram-support-phone-number/</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thegraydome.com/en/blog/canada-meta-account-recovery-privacy-commissioner/</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thegraydome.com/en/blog/hacked-account-report-ftc-ic3-canadian-anti-fraud-centre/</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thegraydome.com/en/blog/facebook-marketplace-access-disabled-appeal/</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thegraydome.com/en/blog/instagram-business-account-hacked-small-business/</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
   <url><loc>https://thegraydome.com/en/blog/instagram-hacked-no-email-or-phone/</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://thegraydome.com/en/blog/instagram-account-suspended-appeal/</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://thegraydome.com/en/blog/facebook-account-disabled-how-to-get-it-back/</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>

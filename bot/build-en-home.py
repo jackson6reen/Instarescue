@@ -7,7 +7,7 @@ import re, json, urllib.parse, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 src = (ROOT / "index.html").read_text(encoding="utf-8")
 WA = "972502843811"
-def wa(msg): return f"https://wa.me/{WA}?text={urllib.parse.quote(msg)}"
+def wa(msg): return f"https://wa.me/{WA}?text={urllib.parse.quote(msg + chr(10) + 'I\'m located in (US state / Canadian province): ')}"
 
 # ---------- text nodes / attributes: Hebrew -> English ----------
 T = {
@@ -175,6 +175,20 @@ T = {
  "בר ליאון - מנכ״ל ומייסד The Gray Dome": "Bar Leon – CEO & Founder of The Gray Dome",
 }
 
+NA_SECTION = """<!-- US & CANADA -->
+<section style="padding:64px 24px;background:#fff">
+  <div style="max-width:1100px;margin:0 auto">
+    <h2 style="font-size:clamp(26px,3.4vw,38px);margin:0 0 10px;text-align:center">Serving clients in the United States &amp; Canada</h2>
+    <p style="text-align:center;color:var(--text-secondary);max-width:720px;margin:0 auto 32px;font-size:18px">Free case review on WhatsApp, replies across North American time zones, a fixed price in USD and a written client agreement before anything is charged. Accepted cases are paid upfront; if a recovery fails, you receive a partial refund according to the work done.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px">
+      <a href="/en/account-recovery-usa/" style="display:block;border:1px solid var(--border);border-radius:16px;padding:22px;text-decoration:none;color:var(--text-primary)"><strong style="font-size:20px">Account recovery in the USA →</strong><p style="margin:8px 0 0;color:var(--text-secondary)">Hacked or disabled Instagram, Facebook, Marketplace, business Pages and ad accounts.</p></a>
+      <a href="/en/account-recovery-canada/" style="display:block;border:1px solid var(--border);border-radius:16px;padding:22px;text-decoration:none;color:var(--text-primary)"><strong style="font-size:20px">Account recovery in Canada →</strong><p style="margin:8px 0 0;color:var(--text-secondary)">Including what Meta's Dec 2026 commitments to the Privacy Commissioner mean for you.</p></a>
+      <a href="/en/blog/account-recovery-service-legit-or-scam/" style="display:block;border:1px solid var(--border);border-radius:16px;padding:22px;text-decoration:none;color:var(--text-primary)"><strong style="font-size:20px">Legit service or scam? →</strong><p style="margin:8px 0 0;color:var(--text-secondary)">The 7 questions to ask any recovery service before paying – including us.</p></a>
+    </div>
+  </div>
+</section>
+"""
+
 out = src
 # 1. remove testimonials section (Hebrew chats aren't reproduced in English) and its links
 out = re.sub(r'\s*<!-- SOCIAL PROOF[^>]*-->\s*<section class="social-proof"[\s\S]*?</section>', "", out)
@@ -183,7 +197,7 @@ out = re.sub(r'\s*<li><a href="#testimonials">[^<]*</a></li>', "", out)
 # 2. JSON-LD -> English
 ld = {"@context": "https://schema.org", "@type": "ProfessionalService", "name": "The Gray Dome", "url": "https://thegraydome.com/en/",
       "description": "Independent guided recovery for hacked, banned and disabled Facebook, Instagram and WhatsApp accounts, including ad accounts and Business Manager. Not affiliated with Meta.",
-      "telephone": "+972502843811", "areaServed": "Worldwide", "inLanguage": "en",
+      "telephone": "+972502843811", "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Country", "name": "Canada"}], "inLanguage": "en-US",
       "knowsAbout": ["Instagram account recovery", "Facebook account recovery", "WhatsApp account recovery", "Business Manager", "Disabled ad account"],
       "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Services", "itemListElement": [
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Instagram account recovery", "url": "https://thegraydome.com/en/instagram-recovery/"}},
@@ -224,7 +238,9 @@ out = out.replace('<html lang="he" dir="rtl">', '<html lang="en" dir="ltr">')
 out = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="https://thegraydome.com/en/">', out)
 out = re.sub(r'<meta property="og:url" content="[^"]*">', '<meta property="og:url" content="https://thegraydome.com/en/">', out)
 out = out.replace('content="he_IL"', 'content="en_US"')
-out = re.sub(r'<link rel="alternate" hreflang="x-default" href="[^"]*">', '<link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/">', out)
+out = re.sub(r'<link rel="alternate" hreflang="x-default" href="[^"]*">', '<link rel="alternate" hreflang="x-default" href="https://thegraydome.com/en/"><link rel="alternate" hreflang="en-US" href="https://thegraydome.com/en/"><link rel="alternate" hreflang="en-CA" href="https://thegraydome.com/en/">', out)
+out = out.replace('<meta property="og:locale" content="en_US">', '<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="en_CA">')
+out = out.replace('<!-- HOW IT WORKS -->', NA_SECTION + '\n<!-- HOW IT WORKS -->', 1)
 out = out.replace('<li><a href="/en/" hreflang="en" lang="en" onclick="document.cookie=\'tgd_lang=en;path=/;max-age=31536000;SameSite=Lax\'">English</a></li>',
                   '<li><a href="/" hreflang="he" lang="he" onclick="document.cookie=\'tgd_lang=he;path=/;max-age=31536000;SameSite=Lax\'">עברית</a></li>')
 for a, b in [("/instagram-recovery/", "/en/instagram-recovery/"), ("/facebook-recovery/", "/en/facebook-recovery/"),

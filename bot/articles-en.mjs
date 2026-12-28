@@ -2,7 +2,8 @@
 // Built by: node bot/en.mjs
 import EN2 from "./articles-en-2.mjs";
 import ENONLY from "./articles-en-only.mjs";
-export default [...ENONLY, ...EN2,
+import ENUS from "./articles-en-us.mjs";
+export default [...ENUS, ...ENONLY, ...EN2,
 {
   slug: "instagram-hacked-what-to-do",
   title: "Instagram Hacked? What to Do Right Now – Step-by-Step Recovery Guide",

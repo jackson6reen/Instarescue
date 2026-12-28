@@ -14,7 +14,8 @@ const posts = JSON.parse(fs.readFileSync(path.join(ROOT, "bot/posts.json"), "utf
 const dateOf = (slug) => ARTICLES.find((a) => a.slug === slug)?.date || posts.find((p) => p.slug === slug)?.date || "2026-12-02";
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const wa = (m) => `https://wa.me/${WA}?text=${encodeURIComponent(m || "Hi, I need help with my account")}`;
+const wa = (m) => `https://wa.me/${WA}?text=${encodeURIComponent((m || "Hi, I need help with my account") + "\nI'm located in (US state / Canadian province): ")}`;
+const AREA = [{ "@type": "Country", name: "United States" }, { "@type": "Country", name: "Canada" }];
 const enDate = (d) => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
 const setLang = (l) => `document.cookie='tgd_lang=${l};path=/;max-age=31536000;SameSite=Lax'`;
 
@@ -48,28 +49,28 @@ function head({ title, desc, url, heUrl, schema, type = "website" }) {
 <html lang="en" dir="ltr"><head><meta charset="UTF-8">
 ${ANALYTICS}<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}">
-${heUrl ? `<link rel="alternate" hreflang="en" href="${url}"><link rel="alternate" hreflang="he" href="${heUrl}"><link rel="alternate" hreflang="x-default" href="${url}">` : ""}
-<meta property="og:type" content="${type}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:locale" content="en_US"><meta property="og:site_name" content="The Gray Dome">
+<link rel="alternate" hreflang="en-US" href="${url}"><link rel="alternate" hreflang="en-CA" href="${url}">${heUrl ? `<link rel="alternate" hreflang="en" href="${url}"><link rel="alternate" hreflang="he" href="${heUrl}"><link rel="alternate" hreflang="x-default" href="${url}">` : ""}
+<meta property="og:type" content="${type}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="en_CA"><meta property="og:site_name" content="The Gray Dome">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
 <style>${CSS}</style>
 ${schema.map((s) => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join("\n")}
 </head><body>
-<header class="top"><div class="in"><a class="logo" href="/en/">The Gray Dome</a><nav><a href="/en/instagram-recovery/">Instagram</a><a href="/en/facebook-recovery/">Facebook</a><a href="/en/whatsapp-recovery/">WhatsApp</a><a href="/en/blog/">Guides</a><a href="${heUrl ? new URL(heUrl).pathname : "/blog/"}" hreflang="he" lang="he" onclick="${setLang("he")}">עברית</a></nav></div></header>`;
+<header class="top"><div class="in"><a class="logo" href="/en/">The Gray Dome</a><nav><a href="/en/instagram-recovery/">Instagram</a><a href="/en/facebook-recovery/">Facebook</a><a href="/en/whatsapp-recovery/">WhatsApp</a><a href="/en/account-recovery-usa/">USA</a><a href="/en/account-recovery-canada/">Canada</a><a href="/en/blog/">Guides</a><a href="${heUrl ? new URL(heUrl).pathname : "/blog/"}" hreflang="he" lang="he" onclick="${setLang("he")}">עברית</a></nav></div></header>`;
 }
 
 const foot = (msg) => `<a class="wa-float" href="${wa(msg)}" target="_blank" rel="noopener">💬 WhatsApp us</a></body></html>\n`;
 
 const cta = (msg, title = "Want us to look at your case?", text = "Message us on WhatsApp with what happened. We'll reply with an honest assessment and a price in USD – before you pay anything.", label = "Free case review on WhatsApp") =>
-  `<div class="cta"><p><strong>${title}</strong></p><p>${text}</p><a class="btn-wa" href="${wa(msg)}" target="_blank" rel="noopener">${label}</a><p style="font-size:14px;color:#5f6368;margin-top:10px">Our team is based in Israel (GMT+2). We usually reply within a few hours, across US, UK and European time zones.</p></div>`;
+  `<div class="cta"><p><strong>${title}</strong></p><p>${text}</p><a class="btn-wa" href="${wa(msg)}" target="_blank" rel="noopener">${label}</a><p style="font-size:14px;color:#5f6368;margin-top:10px">We serve clients in the United States and Canada. We usually reply within a few hours, across Eastern, Central, Mountain and Pacific time.</p></div>`;
 
 const PRICING = `<h2>Pricing</h2>
 <p>Every case is different – a hacked personal profile is not the same job as a disabled Business Manager with three ad accounts. So we don't publish a one-size-fits-all price:</p>
 <ol class="steps">
 <li><strong>Free case review.</strong> Tell us on WhatsApp what happened and send screenshots of what you see.</li>
 <li><strong>Honest answer + quote in USD.</strong> If you can fix it yourself, we'll tell you how – free. If it needs our help, you get a fixed price and the scope in writing.</li>
-<li><strong>You decide.</strong> Nothing is charged until you've accepted the quote and the written terms.</li>
+<li><strong>You decide.</strong> Nothing is charged until you've accepted the quote and the written terms. Accepted cases are paid upfront, in USD.</li>
 </ol>
-<p>Full terms, including our refund policy: <a href="/en/agreement/">client service agreement</a>.</p>`;
+<p>If a recovery doesn't succeed, you receive a partial refund according to the work actually done on your case. Full terms: <a href="/en/agreement/">client service agreement</a>.</p>`;
 
 const TRUST = `<div class="trust"><strong>How we work:</strong> we never ask for your password or 2FA codes, we never "hack back" or bypass security, and we only use the platforms' official recovery and appeal processes – you take the actions from your own device while we guide you. No one can honestly guarantee a recovery, and we won't either.</div>`;
 
@@ -112,7 +113,7 @@ const SERVICES = [
       ["Do you need my password?", "No. You take every action from your own device; we tell you exactly what to do and what to write."],
       ["How much does it cost?", "It depends on the case. After a free review we give you a fixed price in USD. Nothing is charged before you accept it."],
       ["Can you guarantee my account back?", "No – and you should be wary of anyone who does. Only Meta can restore an account. We maximize your chances by doing it correctly."],
-      ["I'm outside Israel. Is that a problem?", "No. Everything happens on WhatsApp and the platforms are the same worldwide. We cover US, UK and European business hours."],
+      ["Do you work with clients in the US and Canada?", "Yes – that's who we mainly serve. Everything happens on WhatsApp, and we reply across North American time zones."],
     ],
   },
   {
@@ -177,15 +178,89 @@ const SERVICES = [
       ["Can you help with WhatsApp Business API numbers?", "Yes – those reviews go through Meta Business tools, and we help you prepare them."],
     ],
   },
+  {
+    slug: "account-recovery-usa",
+    enOnly: true,
+    title: "Instagram & Facebook Account Recovery Service in the USA",
+    seo: "Instagram & Facebook Account Recovery Service USA – Hacked or Disabled | The Gray Dome",
+    desc: "Hacked, disabled or locked out of Instagram or Facebook in the US? Independent account recovery service using Meta's official processes. Free case review, fixed price in USD, written agreement, no passwords.",
+    msg: "Hi, I'm in the US and need help recovering my account",
+    body: `<p class="lead"><strong>Locked out of Instagram or Facebook in the United States?</strong> We're an independent account recovery service for people, creators and small businesses across the US. We guide you through Meta's official recovery and appeal processes – correctly, the first time – with a free case review, a fixed price in USD and a written client agreement. We never ask for your password or codes.</p>
+<h2>Cases we handle for US clients</h2>
+<div class="grid three">
+<div class="card"><h3>Hacked Instagram</h3><p>Email, phone and 2FA changed by the hacker; failed video selfie; brand accounts with no photos of a person.</p></div>
+<div class="card"><h3>Disabled or suspended</h3><p>Appeals for Facebook and Instagram accounts disabled after a hack, a false report or an automated mistake.</p></div>
+<div class="card"><h3>Business Pages &amp; ads</h3><p>Pages taken over, ad accounts running on your card, Business portfolio restrictions.</p></div>
+<div class="card"><h3>Marketplace</h3><p>Marketplace access removed or account disabled after listings.</p></div>
+<div class="card"><h3>WhatsApp</h3><p>Takeovers, unknown PIN, bans of WhatsApp Business numbers.</p></div>
+<div class="card"><h3>Lock-down</h3><p>2FA, admins, devices and partners secured after recovery.</p></div>
+</div>
+<h2>Why US clients choose guided help</h2>
+<ul>
+<li><strong>There's no phone line.</strong> Meta has no customer-service number for hacked or disabled accounts – numbers you find online are usually scams. <a href="/en/blog/facebook-instagram-support-phone-number/">How to really reach Meta</a>.</li>
+<li><strong>Attempts are limited.</strong> Failed verifications and rushed appeals can close options. A disabled-account appeal is often one shot.</li>
+<li><strong>Money is involved.</strong> Unauthorized ad spend, scam posts to your followers, a store that stopped selling. <a href="/en/blog/hacked-account-report-ftc-ic3-canadian-anti-fraud-centre/">Where to report it (FTC, IC3)</a>.</li>
+</ul>
+<h2>How we're different from "recovery hackers"</h2>
+<p>No passwords, no codes, no "inside contacts at Meta", no guarantees and no crypto payments. Read <a href="/en/blog/account-recovery-service-legit-or-scam/">how to tell a legitimate recovery service from a scam</a> – and hold us to the same standard.</p>
+<h2>Free guides for US users</h2>
+<ul>
+<li><a href="/en/blog/instagram-account-recovery-cost/">How much does account recovery cost?</a></li>
+<li><a href="/en/blog/instagram-hacked-no-email-or-phone/">Instagram hacked with no email or phone number</a></li>
+<li><a href="/en/blog/instagram-business-account-hacked-small-business/">Business Instagram hacked – small business checklist</a></li>
+<li><a href="/en/blog/facebook-account-disabled-how-to-get-it-back/">Facebook account disabled – how to get it back</a></li>
+<li><a href="/en/blog/facebook-marketplace-access-disabled-appeal/">Facebook Marketplace access removed</a></li>
+</ul>`,
+    faq: [
+      ["Do you serve clients across the US?", "Yes – all 50 states. Everything happens on WhatsApp, and we reply across Eastern, Central, Mountain and Pacific time."],
+      ["Are you affiliated with Meta?", "No. We're an independent service. Only Meta can restore an account; we help you through the official process correctly."],
+      ["How much does it cost?", "After a free review we quote a fixed price in USD, paid upfront once you accept the written agreement. If the recovery fails, you get a partial refund according to the work done."],
+      ["Do you need my password?", "Never. You take every action from your own device while we guide you."],
+      ["Can you guarantee recovery?", "No, and nobody honest can. We'll tell you your realistic chances before you pay."],
+    ],
+  },
+  {
+    slug: "account-recovery-canada",
+    enOnly: true,
+    title: "Instagram & Facebook Account Recovery Service in Canada",
+    seo: "Instagram & Facebook Account Recovery Service Canada – Hacked or Disabled | The Gray Dome",
+    desc: "Hacked, disabled or locked out of Instagram or Facebook in Canada? Independent recovery service using Meta's official processes. Free case review, fixed price in USD, written agreement, no passwords.",
+    msg: "Hi, I'm in Canada and need help recovering my account",
+    body: `<p class="lead"><strong>Locked out of Instagram or Facebook in Canada?</strong> We help people, creators and small businesses across Canada get through Meta's official recovery and appeal processes. Free case review, a fixed price in USD, a written client agreement – and we never ask for your password or codes.</p>
+<h2>What's new for Canadians</h2>
+<p>In December 2026, Canada's Privacy Commissioner announced that Meta had signed an undertaking to improve recovery for hacked and suspended accounts, communicate better with locked-out users and simplify appeals. <a href="/en/blog/canada-meta-account-recovery-privacy-commissioner/">What it means for you</a>. Until those changes are visible, the regular flows still apply – and preparation still makes the difference.</p>
+<h2>Cases we handle for Canadian clients</h2>
+<div class="grid three">
+<div class="card"><h3>Hacked accounts</h3><p>Email, phone and 2FA changed; identity confirmation with video selfie or ID.</p></div>
+<div class="card"><h3>Disabled &amp; suspended</h3><p>Well-prepared appeals, especially after the hacker's activity got the account disabled.</p></div>
+<div class="card"><h3>Businesses</h3><p>Pages, ad accounts, Business portfolio, WhatsApp Business numbers.</p></div>
+</div>
+<h2>If money was involved</h2>
+<p>Call your bank about unauthorized charges and report fraud to the Canadian Anti-Fraud Centre. <a href="/en/blog/hacked-account-report-ftc-ic3-canadian-anti-fraud-centre/">Full reporting guide</a>.</p>
+<h2>Free guides</h2>
+<ul>
+<li><a href="/en/blog/account-recovery-service-legit-or-scam/">Is a paid recovery service legit?</a></li>
+<li><a href="/en/blog/facebook-instagram-support-phone-number/">Is there a Facebook or Instagram phone number in Canada?</a></li>
+<li><a href="/en/blog/instagram-account-suspended-appeal/">Instagram suspended my account – how to appeal</a></li>
+<li><a href="/en/blog/instagram-business-account-hacked-small-business/">Business Instagram hacked – checklist</a></li>
+</ul>`,
+    faq: [
+      ["Do you serve all provinces?", "Yes. We work with clients across Canada on WhatsApp, in English."],
+      ["Do you charge in Canadian dollars?", "Quotes are in USD. You'll see the exact amount in writing before you decide."],
+      ["Are you affiliated with Meta?", "No. We're independent and only use the platforms' official processes."],
+      ["Do you need my password?", "Never. You stay in control and take every action from your own device."],
+      ["Can you guarantee recovery?", "No. Only Meta can restore an account. We tell you your realistic chances before you pay."],
+    ],
+  },
 ];
 
 function renderService(p) {
   const url = `${SITE}/en/${p.slug}/`;
   const schema = [
-    { "@context": "https://schema.org", "@type": "Service", name: p.title, serviceType: "Account recovery guidance", areaServed: "Worldwide", inLanguage: "en-US", provider: org, url },
+    { "@context": "https://schema.org", "@type": "Service", name: p.title, serviceType: "Account recovery guidance", areaServed: AREA, inLanguage: "en-US", provider: org, url },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: p.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
   ];
-  return `${head({ title: p.seo, desc: p.desc, url, heUrl: `${SITE}/${p.slug}/`, schema })}
+  return `${head({ title: p.seo, desc: p.desc, url, heUrl: p.enOnly ? null : `${SITE}/${p.slug}/`, schema })}
 <main><span class="pill">Independent service · Free case review</span><h1>${esc(p.title)}</h1>
 ${p.body}
 ${cta(p.msg)}
@@ -247,7 +322,7 @@ function renderHome() {
     ["What if my case can't be fixed?", "We'll tell you before you pay. If there's no realistic path, we say so."],
   ];
   const schema = [
-    { "@context": "https://schema.org", "@type": "ProfessionalService", name: "The Gray Dome", url, description: "Independent account recovery guidance for hacked, banned and disabled Facebook, Instagram and WhatsApp accounts.", areaServed: "Worldwide", inLanguage: "en-US",
+    { "@context": "https://schema.org", "@type": "ProfessionalService", name: "The Gray Dome", url, description: "Independent account recovery guidance for hacked, banned and disabled Facebook, Instagram and WhatsApp accounts.", areaServed: AREA, inLanguage: "en-US",
       contactPoint: { "@type": "ContactPoint", contactType: "customer support", telephone: "+" + WA, availableLanguage: ["English", "Hebrew"] } },
     { "@context": "https://schema.org", "@type": "WebSite", name: "The Gray Dome", url, inLanguage: "en-US" },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
